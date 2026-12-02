@@ -64,6 +64,8 @@ const BOOKS_DATABASE = [
     // [신간 도서 (isNew: true)]
     // ======================================================================
    
+    
+   
     {
         id: 1012,
         publisherId: "pub-2",
@@ -74,6 +76,17 @@ const BOOKS_DATABASE = [
         description: "Meditasaun loron-loron husi loron 1 to'o 31 fulan-Dezembru (Evangellu João) iha lian Tetun no Inglés, kompletu ho insight teolójiku, pergunta reflesaun no orasaun.",
         coverImage: "images/q-book-cover.jpeg",
         customUrl: "q-time.html"
+    },
+    {
+        id: 1024,
+        publisherId: "pub-3",
+        isNew: true,
+        title: "Lenuk Tasi iha Ilha Atauro ho Rui (Baby Sea Turtle and Rui on Atauro Island)",
+        author: "S&J Press • Biblioteka ba Labarik",
+        issueLabel: "Foun • Istória 01",
+        description: "Istória edukativa kona-ba Rui ne'ebé salva lenuk tasi oan husi rede iha tasi-ibun Ilha Atauro iha lian Tetun no Inglés, ho pergunta reflesaun ba inan-aman.",
+        coverImage: "images/stories/story_01/page1.webp",
+        customUrl: "story.html?book=story_01&pub=pub-3"
     },
     {
         id: 1013,
@@ -97,17 +110,7 @@ const BOOKS_DATABASE = [
     coverImage: "images/bookLet/booklet_WB_01.jpg",
     customUrl: "study-guide.html"
     },
-    {
-        id: 1009,
-        publisherId: "pub-2",
-        isNew: true,
-        title: "Kurríkulu Eskola Domingu — Vol. 1 (Semana 1–16)",
-        author: "Eskola Domingu Timor-Leste",
-        issueLabel: "Disípulu • Vol. 1",
-        description: "Lisaun semana 1 to'o 16 ba labarik sira iha lian Tetun, kompletu ho istória moris, pergunta, misaun prátika no imajem.",
-        coverImage: "images/sundaySchool/vol-1.jpeg",
-        customUrl: "data/books/kurikulum_q1.html"
-    },
+   
     
 
     // ======================================================================
@@ -157,6 +160,17 @@ const BOOKS_DATABASE = [
         coverImage: "images/hei_cate.jpg",
         customUrl: "catechism.html?doc=hei"
     },
+     {
+        id: 1009,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Kurríkulu Eskola Domingu — Vol. 1 (Semana 1–16)",
+        author: "Eskola Domingu Timor-Leste",
+        issueLabel: "Disípulu • Vol. 1",
+        description: "Lisaun semana 1 to'o 16 ba labarik sira iha lian Tetun, kompletu ho istória moris, pergunta, misaun prátika no imajem.",
+        coverImage: "images/sundaySchool/vol-1.jpeg",
+        customUrl: "data/books/kurikulum_q1.html"
+    },
     {
         id: 1010,
         publisherId: "pub-2",
@@ -189,6 +203,50 @@ const BOOKS_DATABASE = [
         description: "Estudu kona-ba objetu, kauza, fundasaun, garantia no rezultadu husi fiar salvasaun nian iha lian Tetun no Inglés.",
         coverImage: "images/bookLet/booklet_02.jpg",
         customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet_02.json"
+    },
+     {
+        id: 1025,
+        publisherId: "pub-3",
+        isNew: false,
+        title: "Bote Haas no Fahe Ba Malu iha Basar Taibesi (Mango Basket and Sharing at Taibesi Market)",
+        author: "S&J Press • Biblioteka ba Labarik",
+        issueLabel: "Foun • Istória 02",
+        description: "Istória kona-ba Ami ne'ebé ajuda inan iha Basar Taibesi no aprende ksolok hodi fahe ba malu haas midar ho kolega iha lian Tetun no Inglés.",
+        coverImage: "images/stories/story_02/page1.webp",
+        customUrl: "story.html?book=story_02&pub=pub-3"
+    },
+    {
+        id: 1026,
+        publisherId: "pub-3",
+        isNew: false,
+        title: "Toos Kafe no Labarik ne'ebé Hakaas Aan iha Ermera (Coffee Farm and Gabriel Who Tries Hard in Ermera)",
+        author: "S&J Press • Biblioteka ba Labarik",
+        issueLabel: "Foun • Istória 03",
+        description: "Istória kona-ba Gabriel iha toos kafe foho leten Ermera ne'ebé aprende hili fuan kafe mean ho pasiénsia no hakaas aan iha lian Tetun no Inglés.",
+        coverImage: "images/stories/story_03/page1.webp",
+        customUrl: "story.html?book=story_03&pub=pub-3"
+    },
+    {
+        id: 1027,
+        publisherId: "pub-3",
+        isNew: false,
+        title: "Uma Lulik no Avo-Feto nia Tais Soru iha Ainaro (Sacred House and Grandmother's Tais Weaving in Ainaro)",
+        author: "S&J Press • Biblioteka ba Labarik",
+        issueLabel: "Foun • Istória 04",
+        description: "Istória kona-ba bei-oan Leonor no avo-feto soru tais iha uma lulik nia oin iha Ainaro, kore fiu kabuar no kontinua tradisaun iha lian Tetun no Inglés.",
+        coverImage: "images/stories/story_04/page1.webp",
+        customUrl: "story.html?book=story_04&pub=pub-3"
+    },
+    {
+        id: 1028,
+        publisherId: "pub-3",
+        isNew: false,
+        title: "Bola Futebol no Labarik ne'ebé Fiar Aan iha Eskola (Soccer Ball and an Honest Promise at School)",
+        author: "S&J Press • Biblioteka ba Labarik",
+        issueLabel: "Foun • Istória 05",
+        description: "Istória kona-ba Pedro iha kampu eskola ne'ebé koalia lia-loos ho aten-brani wainhira baku tohar janela no hadia sala hamutuk ho kolega iha lian Tetun no Inglés.",
+        coverImage: "images/stories/story_05/page1.webp",
+        customUrl: "story.html?book=story_05&pub=pub-3"
     },
     {
         id: 1004,
