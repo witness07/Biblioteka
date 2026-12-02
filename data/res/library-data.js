@@ -88,6 +88,18 @@ const BOOKS_DATABASE = [
         coverImage: "images/stories/story_01/page1.webp",
         customUrl: "story.html?book=story_01&pub=pub-3"
     },
+    // library-data.js 내 BOOKS_DATABASE 배열의 [신간 도서 (isNew: true)] 구간에 추가
+    {
+        id: 1029,
+        publisherId: "pub-2",
+        isNew: true,
+        title: "Sé mak Maromak? (Who Is God?)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 1",
+        description: "Guia disipuladu ba sarani foun sira kona-ba Maromak Kriador, santidade, domin, soberania, Trindade no moris nu'udar oan Maromak nian iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-01.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-1.json"
+    },
     {
         id: 1013,
         publisherId: "pub-2",
@@ -99,10 +111,17 @@ const BOOKS_DATABASE = [
         coverImage: "images/bookLet/booklet_01.jpg",
         customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet_01.json"
     },
-    {
+  
+   
+    
+
+    // ======================================================================
+    // [지난 출판물 (isNew: false)]
+    // ======================================================================
+     {
     id: 1023,
     publisherId: "pub-2",
-    isNew: true,
+    isNew: false,
     title: "Estudu Bíblia — Livru Kiik 10 (Chapel Library)",
     author: "Chapel Library",
     issueLabel: "Estudu • Livru 1–10",
@@ -110,12 +129,6 @@ const BOOKS_DATABASE = [
     coverImage: "images/bookLet/booklet_WB_01.jpg",
     customUrl: "study-guide.html"
     },
-   
-    
-
-    // ======================================================================
-    // [지난 출판물 (isNew: false)]
-    // ======================================================================
     {
         id: 1008,
         publisherId: "pub-2",
@@ -138,6 +151,7 @@ const BOOKS_DATABASE = [
         coverImage: "images/kor-tetun.jpeg",
         customUrl: "eps_topik.html"
     },
+    
     {
         id: 1006,
         publisherId: "pub-2",
@@ -170,6 +184,105 @@ const BOOKS_DATABASE = [
         description: "Lisaun semana 1 to'o 16 ba labarik sira iha lian Tetun, kompletu ho istória moris, pergunta, misaun prátika no imajem.",
         coverImage: "images/sundaySchool/vol-1.jpeg",
         customUrl: "data/books/kurikulum_q1.html"
+    },
+    {
+        id: 1030,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Tanba Sá Mak Jezús Mai? (Why Did Jesus Come?)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 2",
+        description: "Guia disipuladu ba sarani foun sira kona-ba misaun Jezús Kristu atu salva umanidade husi sala, krus, resureisaun no moris foun iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-02.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-2.json"
+    },
+    {
+        id: 1031,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Sé Mak Jezús Kristu? (Who Is Jesus Christ?)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 3",
+        description: "Guia disipuladu ba sarani foun sira kona-ba promesa Salvadór, Maromak loos no ema loos, moris sem sala, dalan mesak no ukun Kristu nian iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-03.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-3.json"
+    },
+    {
+        id: 1032,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Serteza Salvasaun no Moris Foun (Assurance of Salvation and New Life)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 4",
+        description: "Guia disipuladu ba sarani foun sira kona-ba adopsaun ba familia Maromak nian, moris rohan-laek, serteza salvasaun, kriatura foun no kresimentu fiar iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-04.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-4.json"
+    },
+    {
+        id: 1033,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Oinsá atu Lee no Medita Bíblia (How to Read and Meditate on the Bible)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 5",
+        description: "Guia disipuladu ba sarani foun sira kona-ba Liafuan Maromak nian, hahan espíritu, meditasaun, tempu hakmatek loron-loron no aplika Eskritura iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-05.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-5.json"
+    },
+    {
+        id: 1034,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Orasaun: Ko'alia ho Maromak (Prayer: Talking with God)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 6",
+        description: "Guia disipuladu ba sarani foun sira kona-ba atitude orasaun, Orasaun Na'i nian, fiar no konfiansa, manán hanoin-barak no resposta matenek Maromak nian iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-06.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-6.json"
+    },
+    {
+        id: 1035,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Espíritu Santu nia Tulun no Obediénsia (The Help of the Holy Spirit and Obedience)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 7",
+        description: "Guia disipuladu ba sarani foun sira kona-ba Pesoa Espíritu Santu nian, hela iha laran, la'o tuir Espíritu, fuan Espíritu nian no obediénsia ho ksolok iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-07.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-7.json"
+    },
+    {
+        id: 1036,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Manán Tentasaun no Provasaun (Overcoming Temptation and Trials)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 8",
+        description: "Guia disipuladu ba sarani foun sira kona-ba funu espíritu, armadura Maromak nian, dalan sai, proteje laran no hanoin, arrependimentu no vitória iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-08.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-8.json"
+    },
+    {
+        id: 1037,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Igreja Lokál no Komunhaun (The Local Church and Christian Fellowship)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 9",
+        description: "Guia disipuladu ba sarani foun sira kona-ba Kristu nia isin-lolon, igreja lokál, adorasaun komun, batizmu, Na'i nia Jantár, komunhaun no misaun iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-09.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-9.json"
+    },
+    {
+        id: 1038,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Moris nu'udar Testemuña (Living as a Witness of Christ)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 10",
+        description: "Guia disipuladu ba sarani foun sira kona-ba bolun sasin, fahe testemuñu rasik, hadomi família no viziñu, fahe Evanjellu ho simples no harii disípulu iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-10.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-10.json"
     },
     {
         id: 1010,
