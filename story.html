@@ -178,7 +178,6 @@
             border-color: var(--accent-color);
         }
 
-        /* 성경 인물 선택 드롭다운 강조 스타일 */
         .char-select {
             border-color: var(--primary-color);
             background-color: #eff6ff;
@@ -300,7 +299,6 @@
             min-height: 0;
         }
 
-        /* 성경 인물 마지막 슬라이드(생각 정리 & 생활 적용) 전용 전체 1단 레이아웃 */
         .book-spread-layout.reflection-mode {
             grid-template-columns: 1fr;
         }
@@ -426,7 +424,6 @@
             border-top: none;
         }
 
-        /* 성경 인물 생각 정리 & 생활 적용 카드 스타일 */
         .reflection-card-wrap {
             display: flex;
             flex-direction: column;
@@ -450,7 +447,6 @@
             border-radius: 12px;
         }
 
-        /* 하단 이전 / 다음 페이지 내비게이션 */
         .story-footer-nav {
             display: flex;
             align-items: center;
@@ -664,7 +660,6 @@
 </head>
 <body>
 
-    <!-- 상단 헤더 -->
     <header>
         <div class="header-inner">
             <a href="index.html" class="brand-title">
@@ -679,24 +674,19 @@
         </div>
     </header>
 
-    <!-- 상단 컨트롤 툴바 -->
     <div class="story-toolbar">
         <div class="toolbar-inner">
             <div class="selector-group">
-                <!-- 성경 인물 30선 모드일 때만 표시되는 인물 선택 드롭다운 -->
                 <select id="characterSelect" class="scene-select char-select" style="display:none;" onchange="onCharacterSelectChange()" aria-label="Hili Ema iha Bíblia"></select>
-                <!-- 장면(챕터) 바로가기 드롭다운 -->
                 <select id="sceneSelect" class="scene-select" onchange="onSceneSelectChange()" aria-label="Hili Pájina"></select>
             </div>
 
-            <!-- 언어 표시 모드 선택 -->
             <div class="lang-group" role="group" aria-label="Hili Lian">
                 <button type="button" class="lang-btn active" data-lang="both" onclick="setLanguageMode('both')">Tetun + EN</button>
                 <button type="button" class="lang-btn" data-lang="tet" onclick="setLanguageMode('tet')">Tetun</button>
                 <button type="button" class="lang-btn" data-lang="en" onclick="setLanguageMode('en')">English</button>
             </div>
 
-            <!-- 글자 크기, 야간 모드, 프레젠테이션 전체화면 & 워크북 인쇄 -->
             <div class="tools-group">
                 <button type="button" class="tool-btn" onclick="changeFontSize(-2)" title="Hamenu Letra">A-</button>
                 <button type="button" class="tool-btn" onclick="changeFontSize(2)" title="Haboot Letra">A+</button>
@@ -713,7 +703,6 @@
         </div>
     </div>
 
-    <!-- 메인 동화책 뷰어 -->
     <main>
         <article class="story-book-card">
             <div class="progress-bar-wrap">
@@ -721,14 +710,12 @@
             </div>
 
             <div class="book-spread-layout" id="bookSpreadLayout">
-                <!-- 왼쪽: 삽화 -->
                 <div class="illustration-box" id="illustrationBox">
                     <img id="sceneBgBlur" class="illustration-bg-blur" src="" alt="" aria-hidden="true">
                     <span class="page-indicator-pill" id="pageIndicatorPill">Pájina 1</span>
                     <img id="sceneImage" class="illustration-img" src="" alt="Ilustrasaun Istória">
                 </div>
 
-                <!-- 오른쪽: 텍스트 -->
                 <div class="story-content-area" id="storyContentArea">
                     <div class="scene-header">
                         <div class="scene-chapter-label" id="sceneChapterLabel">KAPÍTULU 1</div>
@@ -739,7 +726,6 @@
                 </div>
             </div>
 
-            <!-- 하단 이전/다음 페이지 버튼 -->
             <div class="story-footer-nav">
                 <button type="button" class="nav-page-btn" id="prevPageBtn" onclick="moveScene(-1)">
                     <i class="fa-solid fa-chevron-left"></i> Uluk
@@ -754,7 +740,6 @@
         </article>
     </main>
 
-    <!-- A4 인쇄 전용 워크북 영역 -->
     <div id="print-workbook"></div>
 
     <footer>
@@ -765,7 +750,8 @@
         /* ==========================================================================
            [통합 리더 로직]
            1) 기존 동화책 모드: story.html?book=sheperd&pub=pub-3
-           2) 성경 인물 30선 모드: story.html?bible=01_abraham&pub=pub-2
+           2) 신규 5권 동화 모드: story.html?book=story_01&pub=pub-3 (story_01 ~ story_05)
+           3) 성경 인물 30선 모드: story.html?bible=01_abraham&pub=pub-2
            ========================================================================== */
         const PUBLISHER_LOGOS = {
             "pub-0": "images/logo-Tiranu.jpeg",
@@ -777,6 +763,8 @@
         const IMAGE_FOLDER_OVERRIDES = {
             "lion_2": "lion"
         };
+
+        const NEW_STORY_SLUGS = new Set(["story_01", "story_02", "story_03", "story_04", "story_05"]);
 
         const FALLBACK_STORY_DATA = {
             title: { en: "The Shepherd Boy & the Wolf", tet: "Bibi-atan Ki'ik ho Lobu" },
@@ -792,13 +780,15 @@
         };
 
         let storyData = null;
-        let renderSlides = []; // 실제 화면에 렌더링할 슬라이드 목록 (성경 인물은 마지막에 reflection 슬라이드 추가)
+        let renderSlides = [];
         let currentSceneIndex = 0;
         let currentLangMode = "both";
         let currentFontSize = 18;
         let isBibleMode = false;
+        let isNewStorySchema = false;
         let bibleCharId = null;
         let bookSlug = "sheperd";
+        let currentPageConfig = null;
 
         function getPageConfig() {
             const params = new URLSearchParams(window.location.search);
@@ -806,20 +796,31 @@
             isBibleMode = Boolean(bibleCharId);
 
             if (isBibleMode) {
+                isNewStorySchema = false;
                 return {
                     jsonPath: `data/bible_characters/${bibleCharId}.json`,
                     imageFolder: `images/bible/${bibleCharId}/`,
                     pubId: params.get("pub") || "pub-2"
                 };
-            } else {
-                bookSlug = params.get("book") || "sheperd";
-                const imgFolder = IMAGE_FOLDER_OVERRIDES[bookSlug] || bookSlug;
+            }
+
+            bookSlug = params.get("book") || "sheperd";
+            isNewStorySchema = NEW_STORY_SLUGS.has(bookSlug);
+
+            if (isNewStorySchema) {
                 return {
-                    jsonPath: `data/res/stories-${bookSlug}.json`,
-                    imageFolder: `images/${imgFolder}/`,
+                    jsonPath: `data/res/${bookSlug}.json`,
+                    imageFolder: "",
                     pubId: params.get("pub") || "pub-3"
                 };
             }
+
+            const imgFolder = IMAGE_FOLDER_OVERRIDES[bookSlug] || bookSlug;
+            return {
+                jsonPath: `data/res/stories-${bookSlug}.json`,
+                imageFolder: `images/${imgFolder}/`,
+                pubId: params.get("pub") || "pub-3"
+            };
         }
 
         function applyPublisherLogo(pubId) {
@@ -829,7 +830,6 @@
             }
         }
 
-        // 성경 인물 30명 드롭다운 로드
         async function loadBibleManifest() {
             const charSelect = document.getElementById("characterSelect");
             charSelect.style.display = "inline-block";
@@ -855,50 +855,93 @@
             window.location.href = `story.html?bible=${nextId}&pub=${pubId}`;
         }
 
+        function normalizeSlides(data, config) {
+            const rawScenes = Array.isArray(data.scenes) ? data.scenes : [];
+            const slides = rawScenes.map((s, idx) => {
+                const sceneNum = s.page || s.scene_number || (idx + 1);
+                let imgSrc = "";
+                if (s.image) {
+                    imgSrc = config.imageFolder ? `${config.imageFolder}${s.image.replace(/^\/+/, "")}` : s.image;
+                } else if (s.image_file) {
+                    imgSrc = `${config.imageFolder}${s.image_file}`;
+                }
+
+                const titleTet = s.title || `Pájina ${sceneNum}`;
+                const titleEn = s.title || `Page ${sceneNum}`;
+                const tetText = s.text_tet ?? s.tetum_translation ?? "";
+                const enText = s.text_en ?? s.english_text ?? "";
+
+                return {
+                    isReflection: false,
+                    scene_number: sceneNum,
+                    title: titleTet,
+                    title_tet: titleTet,
+                    title_en: titleEn,
+                    image_src: imgSrc,
+                    tetum_translation: tetText,
+                    english_text: enText
+                };
+            });
+
+            if (isBibleMode && data.reflection) {
+                slides.push({
+                    isReflection: true,
+                    scene_number: slides.length + 1,
+                    title: "Hanoin no Halo Tuir (Think & Apply)",
+                    reflection: data.reflection
+                });
+            } else if (data.parent_question) {
+                slides.push({
+                    isReflection: true,
+                    scene_number: slides.length + 1,
+                    title: "Pergunta ba Inan-Aman no Labarik",
+                    parentQuestion: data.parent_question
+                });
+            }
+
+            return slides;
+        }
+
         async function loadStoryBook() {
-            const config = getPageConfig();
-            applyPublisherLogo(config.pubId);
+            currentPageConfig = getPageConfig();
+            applyPublisherLogo(currentPageConfig.pubId);
 
             if (isBibleMode) {
-                loadBibleManifest();
+                await loadBibleManifest();
+            } else {
+                document.getElementById("headerBrandBadge").innerText = "Istória";
             }
 
             try {
                 if (window.location.protocol === "blob:") {
                     throw new Error("Preview blob environment detected");
                 }
-                const response = await fetch(config.jsonPath);
-                if (!response.ok) throw new Error(`JSON 파일을 찾을 수 없습니다: ${config.jsonPath}`);
+                const response = await fetch(currentPageConfig.jsonPath);
+                if (!response.ok) throw new Error(`JSON 파일을 찾을 수 없습니다: ${currentPageConfig.jsonPath}`);
                 storyData = await response.json();
+                if (storyData.title_tet || storyData.title_en) {
+                    isNewStorySchema = true;
+                }
             } catch (err) {
                 console.warn("외부 JSON 로드 실패:", err.message);
                 storyData = FALLBACK_STORY_DATA;
+                isNewStorySchema = false;
             }
 
-            // 제목 설정 (성경 인물 JSON vs 기존 동화 JSON 구조 모두 호환)
             const displayTitle = isBibleMode
                 ? `${storyData.character_name_tet || storyData.character_name_en} (${storyData.bible_reference || ""})`
-                : (storyData.title?.tet || storyData.title?.en || "Istória");
+                : (storyData.title_tet || storyData.title?.tet || storyData.title_en || storyData.title?.en || "Istória");
 
             document.title = `${displayTitle} - Biblioteka Dijitál`;
             document.getElementById("headerBookTitle").innerText = displayTitle;
 
-            // 슬라이드 배열 구성
-            renderSlides = (storyData.scenes || []).map(s => ({ ...s, isReflection: false }));
-            if (isBibleMode && storyData.reflection) {
-                renderSlides.push({
-                    isReflection: true,
-                    scene_number: renderSlides.length + 1,
-                    title: "Hanoin no Halo Tuir (Think & Apply)",
-                    reflection: storyData.reflection
-                });
-            }
+            renderSlides = normalizeSlides(storyData, currentPageConfig);
 
             populateSceneControls();
             renderScene(0);
 
             if (isBibleMode) {
-                buildWorkbookPrintArea(config.imageFolder);
+                buildWorkbookPrintArea(currentPageConfig.imageFolder);
             }
         }
 
@@ -906,9 +949,12 @@
             const selectEl = document.getElementById("sceneSelect");
             const dotsEl = document.getElementById("pageDots");
 
-            selectEl.innerHTML = renderSlides.map((slide, idx) =>
-                `<option value="${idx}">${slide.isReflection ? "💡" : slide.scene_number + "."} ${slide.title}</option>`
-            ).join("");
+            selectEl.innerHTML = renderSlides.map((slide, idx) => {
+                const label = slide.isReflection
+                    ? `💡 ${slide.title}`
+                    : (isNewStorySchema ? `Pájina ${slide.scene_number}` : `${slide.scene_number}. ${slide.title}`);
+                return `<option value="${idx}">${label}</option>`;
+            }).join("");
 
             dotsEl.innerHTML = renderSlides.map((_, idx) =>
                 `<button type="button" class="page-dot ${idx === 0 ? "active" : ""}" onclick="renderScene(${idx})" aria-label="Pájina ${idx + 1}"></button>`
@@ -921,7 +967,6 @@
             const total = renderSlides.length;
             currentSceneIndex = Math.max(0, Math.min(total - 1, index));
             const slide = renderSlides[currentSceneIndex];
-            const config = getPageConfig();
 
             const spreadLayout = document.getElementById("bookSpreadLayout");
             const illusBox = document.getElementById("illustrationBox");
@@ -930,40 +975,61 @@
             document.getElementById("progressBarFill").style.width = `${((currentSceneIndex + 1) / total) * 100}%`;
 
             if (slide.isReflection) {
-                // 마지막 슬라이드: 생각 정리 & 생활 적용 카드
                 spreadLayout.classList.add("reflection-mode");
                 illusBox.style.display = "none";
 
-                document.getElementById("sceneChapterLabel").innerText = `REFLEXAUN • PÁJINA ${currentSceneIndex + 1} / ${total}`;
-                document.getElementById("sceneTitle").innerText = "Hanoin no Halo Tuir";
+                if (slide.reflection) {
+                    document.getElementById("sceneChapterLabel").innerText = `REFLEXAUN • PÁJINA ${currentSceneIndex + 1} / ${total}`;
+                    document.getElementById("sceneTitle").innerText = "Hanoin no Halo Tuir";
 
-                const ref = slide.reflection;
-                const lessonHtml = currentLangMode === "en"
-                    ? `<p class="text-english solo">📌 <b>Lesson:</b> ${ref.core_lesson_en}</p>`
-                    : currentLangMode === "tet"
-                    ? `<p class="text-tetum">📌 <b>Lisaun:</b> ${ref.core_lesson_tet}</p>`
-                    : `<p class="text-tetum">📌 <b>Lisaun:</b> ${ref.core_lesson_tet}</p><p class="text-english">${ref.core_lesson_en}</p>`;
+                    const ref = slide.reflection;
+                    const lessonHtml = currentLangMode === "en"
+                        ? `<p class="text-english solo">📌 <b>Lesson:</b> ${ref.core_lesson_en || ""}</p>`
+                        : currentLangMode === "tet"
+                        ? `<p class="text-tetum">📌 <b>Lisaun:</b> ${ref.core_lesson_tet || ""}</p>`
+                        : `<p class="text-tetum">📌 <b>Lisaun:</b> ${ref.core_lesson_tet || ""}</p><p class="text-english">${ref.core_lesson_en || ""}</p>`;
 
-                const questionHtml = currentLangMode === "en"
-                    ? `<p class="text-english solo" style="font-size:1.1em; font-weight:700;">❓ ${ref.discussion_question_en}</p>`
-                    : currentLangMode === "tet"
-                    ? `<p class="text-tetum" style="font-size:1.15em; font-weight:700;">❓ ${ref.discussion_question_tet}</p>`
-                    : `<p class="text-tetum" style="font-size:1.15em; font-weight:700;">❓ ${ref.discussion_question_tet}</p><p class="text-english">${ref.discussion_question_en}</p>`;
+                    const questionHtml = currentLangMode === "en"
+                        ? `<p class="text-english solo" style="font-size:1.1em; font-weight:700;">❓ ${ref.discussion_question_en || ""}</p>`
+                        : currentLangMode === "tet"
+                        ? `<p class="text-tetum" style="font-size:1.15em; font-weight:700;">❓ ${ref.discussion_question_tet || ""}</p>`
+                        : `<p class="text-tetum" style="font-size:1.15em; font-weight:700;">❓ ${ref.discussion_question_tet || ""}</p><p class="text-english">${ref.discussion_question_en || ""}</p>`;
 
-                textBlock.innerHTML = `
-                    <div class="reflection-card-wrap">
-                        <div class="lesson-highlight">${lessonHtml}</div>
-                        <div class="question-highlight">${questionHtml}</div>
-                    </div>
-                `;
+                    textBlock.innerHTML = `
+                        <div class="reflection-card-wrap">
+                            <div class="lesson-highlight">${lessonHtml}</div>
+                            <div class="question-highlight">${questionHtml}</div>
+                        </div>
+                    `;
+                } else if (slide.parentQuestion) {
+                    const pq = slide.parentQuestion;
+                    const bookTitleTet = storyData.title_tet || "Istória";
+                    const bookTitleEn = storyData.title_en || "Story";
+
+                    document.getElementById("sceneChapterLabel").innerText = `PERGUNTA • PÁJINA ${currentSceneIndex + 1} / ${total}`;
+                    document.getElementById("sceneTitle").innerText = currentLangMode === "en"
+                        ? `${bookTitleEn} — Reflection`
+                        : `${bookTitleTet} — Pergunta`;
+
+                    const qHtml = currentLangMode === "en"
+                        ? `<p class="text-english solo" style="font-size:1.12em; font-weight:700;">❓ ${pq.question_en || ""}</p>`
+                        : currentLangMode === "tet"
+                        ? `<p class="text-tetum" style="font-size:1.15em; font-weight:700;">❓ ${pq.question_tet || ""}</p>`
+                        : `<p class="text-tetum" style="font-size:1.15em; font-weight:700;">❓ ${pq.question_tet || ""}</p><p class="text-english">${pq.question_en || ""}</p>`;
+
+                    textBlock.innerHTML = `
+                        <div class="reflection-card-wrap">
+                            <div class="question-highlight">${qHtml}</div>
+                        </div>
+                    `;
+                }
             } else {
-                // 일반 스토리 장면 (좌측 일러스트 + 우측 본문)
                 spreadLayout.classList.remove("reflection-mode");
                 illusBox.style.display = "flex";
 
                 const imgEl = document.getElementById("sceneImage");
                 const bgBlurEl = document.getElementById("sceneBgBlur");
-                const fullImgPath = `${config.imageFolder}${slide.image_file}`;
+                const fullImgPath = slide.image_src;
 
                 imgEl.src = fullImgPath;
                 if (bgBlurEl) bgBlurEl.src = fullImgPath;
@@ -971,13 +1037,22 @@
 
                 imgEl.onerror = function() {
                     this.onerror = null;
-                    const fallbackUrl = `https://placehold.co/800x600/1e3a8a/ffffff?text=Kapitulu+${slide.scene_number}`;
+                    const fallbackUrl = `https://placehold.co/800x600/1e3a8a/ffffff?text=Pajina+${slide.scene_number}`;
                     this.src = fallbackUrl;
                     if (bgBlurEl) bgBlurEl.src = fallbackUrl;
                 };
 
-                document.getElementById("sceneChapterLabel").innerText = `KAPÍTULU ${slide.scene_number}`;
-                document.getElementById("sceneTitle").innerText = slide.title;
+                if (isNewStorySchema) {
+                    const bookTitle = currentLangMode === "en"
+                        ? (storyData.title_en || storyData.title_tet || "Story")
+                        : (storyData.title_tet || storyData.title_en || "Istória");
+                    document.getElementById("sceneChapterLabel").innerText = `PÁJINA ${slide.scene_number} / ${total}`;
+                    document.getElementById("sceneTitle").innerText = bookTitle;
+                } else {
+                    document.getElementById("sceneChapterLabel").innerText = `KAPÍTULU ${slide.scene_number}`;
+                    document.getElementById("sceneTitle").innerText = slide.title;
+                }
+
                 document.getElementById("pageIndicatorPill").innerText = `Pájina ${currentSceneIndex + 1} / ${total}`;
 
                 if (currentLangMode === "tet") {
@@ -1056,7 +1131,7 @@
            [A4 워크북 인쇄용 크로스워드 퍼즐 생성 및 조판 로직]
            ========================================================================== */
         function generateCrosswordGrid(wordsList) {
-            const cleanWords = wordsList
+            const cleanWords = (wordsList || [])
                 .map((w, idx) => ({
                     word: (w.word_tet || w.word_en || "").toUpperCase().replace(/[^A-Z]/g, ""),
                     clue: w.clue_tet || w.clue_en || "",
@@ -1091,7 +1166,6 @@
 
                         for (let i = 0; i < current.word.length; i++) {
                             if (current.word[i] === cellChar) {
-                                // 세로 배치 검사
                                 const rStart = r - i;
                                 if (rStart >= 0 && rStart + current.word.length <= size) {
                                     let ok = true;
@@ -1111,7 +1185,7 @@
                                         break;
                                     }
                                 }
-                                // 가로 배치 검사
+
                                 const cStart = c - i;
                                 if (!isPlaced && cStart >= 0 && cStart + current.word.length <= size) {
                                     let ok = true;
@@ -1184,7 +1258,7 @@
             document.getElementById("print-workbook").innerHTML = `
                 <div class="wb-header">
                     <div>
-                        <h1>Atividade Eskola Domingu: ${storyData.character_name_tet || storyData.character_name_en}</h1>
+                        <h1>Atividade Eskola Domingu: ${storyData.character_name_tet || storyData.character_name_en || ""}</h1>
                         <small>${storyData.bible_reference || ""}</small>
                     </div>
                     <div class="wb-student-info">Naran: ______________________ &nbsp; Data: ____________</div>
