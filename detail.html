@@ -15,12 +15,12 @@
     <header>
         <div class="header-container">
             <a href="index.html" class="logo" title="Fila ba Pájina Prinsipál">
-                <img id="headerLogoImg" src="images/logo-Tiranu.jpeg" alt="Editora Logo"
+                <img id="headerLogoImg" src="images/logo-s-j.png" alt="Editora Logo"
                     onerror="this.onerror=null; this.src='https://placehold.co/180x60/1e3a8a/ffffff?text=LIBRARY';">
                 <div class="logo-text-group">
-                    <span class="logo-subtitle" id="headerTopSub">EDITORA</span>
-                    <span class="logo-title" id="headerTitle">Naran Editora</span>
-                    <span class="logo-subtitle" id="headerBottomSub">Slogan Editora</span>
+                    <span class="logo-subtitle" id="headerTopSub">SALAUN</span>
+                    <span class="logo-title" id="headerTitle">Biblioteka Dijitál</span>
+                    <span class="logo-subtitle" id="headerBottomSub">SUE AND JUN VOCATIONAL TRAINING CENTER</span>
                 </div>
             </a>
 
@@ -132,13 +132,21 @@
             const pubId = getSelectedPublisherId();
             const pub = getPublisherById(pubId);
 
-            // 상단 헤더 로고 및 출판사명 동적 변경
+            // 상단 헤더 로고 및 출판사명 동적 변경 (pub-0만 개별 로고 유지, 나머지는 대표 로고로 통일)
             const logoImgEl = document.getElementById("headerLogoImg");
-            logoImgEl.src = pub.logoImg || "images/logo-s-j.png";
-            logoImgEl.alt = `${pub.headerTitle} Logo`;
-            document.getElementById("headerTopSub").innerText = pub.headerTopSub;
-            document.getElementById("headerTitle").innerText = pub.headerTitle;
-            document.getElementById("headerBottomSub").innerText = pub.headerBottomSub;
+            if (pubId === "pub-0") {
+                logoImgEl.src = pub.logoImg || "images/logo-s-j.png";
+                logoImgEl.alt = `${pub.headerTitle} Logo`;
+                document.getElementById("headerTopSub").innerText = pub.headerTopSub;
+                document.getElementById("headerTitle").innerText = pub.headerTitle;
+                document.getElementById("headerBottomSub").innerText = pub.headerBottomSub;
+            } else {
+                logoImgEl.src = "images/logo-s-j.png";
+                logoImgEl.alt = "Biblioteka Dijitál Logo";
+                document.getElementById("headerTopSub").innerText = "SALAUN";
+                document.getElementById("headerTitle").innerText = "Biblioteka Dijitál";
+                document.getElementById("headerBottomSub").innerText = "SUE AND JUN VOCATIONAL TRAINING CENTER";
+            }
 
             // 배너 정보 업데이트
             document.title = `${pub.name} - Biblioteka Dijitál`;
