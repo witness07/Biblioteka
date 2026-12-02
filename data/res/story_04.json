@@ -1,0 +1,56 @@
+{
+  "id": "story_04",
+  "reading_time": "5 min",
+  "title_ko": "아이나로 전통 집과 할머니의 타이스 직조",
+  "title_en": "Sacred House and Grandmother's Tais Weaving in Ainaro",
+  "title_tet": "Uma Lulik no Avo-Feto nia Tais Soru iha Ainaro",
+  "scenes": [
+    {
+      "page": 1,
+      "image": "images/stories/story_04/page1.webp",
+      "text_ko": "시원한 산 공기가 감도는 아이나로 마을의 전통 집 마당에서 할머니가 타이스를 짜고 계셨어요. 고운 실들이 오가며 아름다운 무늬가 조금씩 모습을 드러냈지요.",
+      "text_en": "In the courtyard of a traditional house in Ainaro surrounded by cool mountain air, Grandmother was weaving tais. As fine threads moved back and forth, lovely patterns slowly appeared.",
+      "text_tet": "Iha uma lulik nia oin iha vila Ainaro nebe anin foho malirin, avo-feto soru hela tais. Fiu midar sira tama-sai no halo motivu bonito mosu neneik."
+    },
+    {
+      "page": 2,
+      "image": "images/stories/story_04/page2.webp",
+      "text_ko": "손녀 레오노르는 할머니 곁에 다가가 알록달록한 실과 베틀을 호기심 가득한 눈으로 바라보았어요. 실들이 어떻게 엮여 하나의 무늬가 되는지 궁금했지요.",
+      "text_en": "Granddaughter Leonor came close to Grandmother and watched the colorful threads and loom with curious eyes. She wondered how the threads wove together into a single pattern.",
+      "text_tet": "Bei-oan Leonor hakbesik ba avo-feto no haree fiu kór oioin no ai-soru ho matan hakarak hatene. Nia hanoin oinsa fiu sira nebe kesi hamutuk sai motivu ida."
+    },
+    {
+      "page": 3,
+      "image": "images/stories/story_04/page3.webp",
+      "text_ko": "할머니는 미소를 지으며 타이스의 무늬 하나하나에 담긴 가족과 마을의 이야기를 들려주셨어요. 오래전부터 이어져 온 소중한 기억이 실 속에 담겨 있었지요.",
+      "text_en": "Smiling, Grandmother shared stories of family and village woven into each tais pattern. Precious memories passed down from long ago were held within the threads.",
+      "text_tet": "Avo-feto hamnasa no konta istoria kona-ba familia no vila nebe tau iha kada motivu tais nian. Memória folin-boot nebe mai husi uluk kedas tau iha fiu sira-nia laran."
+    },
+    {
+      "page": 4,
+      "image": "images/stories/story_04/page4.webp",
+      "text_ko": "레오노르도 직접 베틀 앞에 앉아 실을 엮어 보려 했지만, 그만 실이 서로 엉켜 버렸어요. 어떻게 풀어야 할지 몰라 안절부절못했지요.",
+      "text_en": "Leonor also sat before the loom to try weaving the threads herself, yet the threads became tangled. Not knowing how to untangle them, she felt uneasy and flustered.",
+      "text_tet": "Leonor mos tuur iha ai-soru oin atu koko soru fiu sira rasik, maibe fiu sira sai kabuar malu. La hatene oinsa kore, nia sente la hakmatek."
+    },
+    {
+      "page": 5,
+      "image": "images/stories/story_04/page5.webp",
+      "text_ko": "할머니는 서두르지 않고 차분하게 다가와 엉킨 실을 함께 풀어 주셨어요. 레오노르는 다시 숨을 고르고 작은 타이스 조각을 끝까지 완성해 냈지요.",
+      "text_en": "Without rushing, Grandmother came over calmly and helped untangle the threads together. Leonor took a steady breath and finished weaving a small piece of tais.",
+      "text_tet": "Avo-feto la ansi no hakbesik ho kalma hodi ajuda kore hamutuk fiu nebe kabuar. Leonor dada iis ho kalma no halo hotu tais pedasuk kiik ida."
+    },
+    {
+      "page": 6,
+      "image": "images/stories/story_04/page6.webp",
+      "text_ko": "마을 축제 날, 레오노르는 직접 짠 작은 타이스를 자랑스럽게 둘렀어요. 우리 마을의 전통을 이어가는 일에 큰 자부심을 느꼈지요.",
+      "text_en": "On the day of the village festival, Leonor proudly wore the small tais she had woven herself. She felt great pride in carrying on her village's tradition.",
+      "text_tet": "Iha loron festa vila nian, Leonor uza tais kiik nebe nia soru rasik ho orgulho. Nia sente orgulho boot hodi kontinua tradisaun ninia vila nian."
+    }
+  ],
+  "parent_question": {
+    "question_ko": "우리 가족이나 마을에서 오래전부터 전해 내려오는 전통 중 내가 가장 자랑스럽게 생각하는 것은 무엇인가요?",
+    "question_en": "Among the traditions passed down in our family or village for a long time, which one are you most proud of?",
+    "question_tet": "Husi tradisaun sira nebe mai husi uluk kedas iha ita-nia familia ka vila, ida-nebe mak ita sente orgulho liu?"
+  }
+}

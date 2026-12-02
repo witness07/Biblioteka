@@ -1,0 +1,56 @@
+{
+  "id": "story_02",
+  "reading_time": "5 min",
+  "title_ko": "타이베시 시장의 망고 바구니와 아미",
+  "title_en": "Mango Basket and Sharing at Taibesi Market",
+  "title_tet": "Bote Haas no Fahe Ba Malu iha Basar Taibesi",
+  "scenes": [
+    {
+      "page": 1,
+      "image": "images/stories/story_02/page1.webp",
+      "text_ko": "활기찬 아침, 아미는 딜리의 타이베시 시장에서 어머니를 따라 노란 망고가 가득 담긴 대나무 바구니를 나르며 가게 일을 도왔어요. 시장 곳곳에서 사람들의 웃음소리와 활기찬 목소리가 울려 퍼졌지요.",
+      "text_en": "On a lively morning at Taibesi Market in Dili, Ami helped at the stall by carrying a bamboo basket full of yellow mangoes beside her mother. Cheerful voices and laughter echoed across the bustling market.",
+      "text_tet": "Iha dader ida nebe rame iha Basar Taibesi iha Dili, Ami ajuda iha loja hodi lori bote nakonu ho haas kinur hamutuk ho ninia inan. Lian hamnasa no lian kontente rona iha sorin-sorin basar laran."
+    },
+    {
+      "page": 2,
+      "image": "images/stories/story_02/page2.webp",
+      "text_ko": "아미가 망고를 정리하다가 옆 가게 근처에 선 어린 친구를 보았어요. 그 친구는 반짝이는 눈으로 바구니 속 달콤한 망고를 바라보며 배가 고픈 표정을 지었지요.",
+      "text_en": "While Ami was arranging the mangoes, she noticed a young child standing near the neighboring stall. That child looked at the sweet mangoes in the basket with bright eyes and a hungry expression.",
+      "text_tet": "Bainhira Ami arranja haas sira, nia haree labarik kiik ida hamrik besik loja sorin. Labarik neba hateke ba haas midar iha bote laran ho matan nabilan no oin hatudu hamlaha."
+    },
+    {
+      "page": 3,
+      "image": "images/stories/story_02/page3.webp",
+      "text_ko": "아미의 마음속에 작은 고민이 생겼어요. 자기도 가장 크고 잘 익은 망고를 먹고 싶었지만, 친구의 빈속을 생각하니 그냥 지나치기 어려웠지요.",
+      "text_en": "A small worry grew in Ami's heart. She wanted to eat the biggest, ripest mango herself, yet thinking of her friend's empty stomach made it hard to just walk away.",
+      "text_tet": "Hanoin kiik ida mosu iha Ami nia fuan. Nia mos hakarak haan haas boot no tasak liu ba nia aan, maibe hanoin kona-ba kolega nia kabun mamuk halo susar atu liu deit."
+    },
+    {
+      "page": 4,
+      "image": "images/stories/story_02/page4.webp",
+      "text_ko": "어머니는 아미의 어깨를 다독이며 이웃과 음식을 나누는 우리 공동체의 따뜻한 마음을 이야기해 주었어요. 함께 나누면 기쁨이 두 배가 된다고 말씀하셨지요.",
+      "text_en": "Ami's mother patted her shoulder and spoke about our community's warm spirit of sharing food with neighbors. She said that when we share together, joy is doubled.",
+      "text_tet": "Inan tapik Ami nia kabaas no koalia kona-ba laran-diak komunidade nian hodi fahe ba malu aihan ho viziñu sira. Nia dehan katak wainhira fahe hamutuk, ksolok sai dala rua."
+    },
+    {
+      "page": 5,
+      "image": "images/stories/story_02/page5.webp",
+      "text_ko": "아미는 환하게 웃으며 가장 달콤한 망고를 친구에게 건넸어요. 친구도 환한 미소로 고맙다고 인사하며 자기가 가져온 시원한 야자수 열매를 나누어 주었지요.",
+      "text_en": "Ami smiled brightly and handed the sweetest mango to her friend. Her friend thanked her with a bright smile and shared a refreshing coconut brought from home.",
+      "text_tet": "Ami hamnasa midar no fo haas midar liu ba ninia kolega. Kolega neba mos agradese ho hamnasa kmanek no fahe ba malu nuu malirin nebe nia lori husi uma."
+    },
+    {
+      "page": 6,
+      "image": "images/stories/story_02/page6.webp",
+      "text_ko": "바구니 속 망고는 줄어들었지만, 아미의 마음은 따뜻한 행복으로 가득 찼어요. 시장의 햇살 아래 두 친구는 서로를 아끼며 즐거운 하루를 이어갔지요.",
+      "text_en": "Though the mangoes in the basket grew fewer, Ami's heart filled with warm happiness. Under the market sunlight, the two friends cared for each other and enjoyed a happy day.",
+      "text_tet": "Maski haas iha bote laran menus ba, Ami nia fuan nakonu ho ksolok manas. Iha loro-matan basar nian, kolega nain rua neba kuida malu no kontinua loron diak ho kontente."
+    }
+  ],
+  "parent_question": {
+    "question_ko": "내가 좋아하는 물건이나 음식을 다른 친구와 나누었을 때 느꼈던 기쁨은 어떠했나요?",
+    "question_en": "How did it feel when you shared a favorite toy or food with another friend?",
+    "question_tet": "Bainhira ita fahe ba malu sasán ka aihan nebe ita gosta liu ho kolega seluk, oinsa mak ita sente ksolok neba?"
+  }
+}

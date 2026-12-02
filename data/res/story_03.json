@@ -1,0 +1,56 @@
+{
+  "id": "story_03",
+  "reading_time": "5 min",
+  "title_ko": "에르메라 커피 농장과 스스로 노력하는 가브리엘",
+  "title_en": "Coffee Farm and Gabriel Who Tries Hard in Ermera",
+  "title_tet": "Toos Kafe no Labarik nebee Hakaas Aan iha Ermera",
+  "scenes": [
+    {
+      "page": 1,
+      "image": "images/stories/story_03/page1.webp",
+      "text_ko": "수확 철이 찾아온 에르메라의 푸른 고산 커피 농장에서 가브리엘은 큰 그늘나무 아래서 즐겁게 놀고 있었어요. 산들바람이 커피나무 잎 사이를 살랑이며 스쳐 지나갔지요.",
+      "text_en": "At a green highland coffee farm in Ermera during harvest season, Gabriel was playing happily beneath a tall shade tree. A gentle breeze rustled through the coffee leaves.",
+      "text_tet": "Iha tempu kolleta iha toos kafe foho leten iha Ermera, Gabriel halimar ho kontente iha ai-samtuku boot ida nia okos. Anin kmaan huu liu husi tahan kafe sira ho neneik."
+    },
+    {
+      "page": 2,
+      "image": "images/stories/story_03/page2.webp",
+      "text_ko": "햇살이 높아지자 부모님이 무더운 날씨 속에서도 바구니를 들고 부지런히 커피 열매를 따고 계셨어요. 가브리엘은 부모님을 돕고 싶다는 마음에 벌떡 일어났지요.",
+      "text_en": "As the sun rose higher, his parents were busily picking coffee cherries with baskets even in the warm weather. Wanting to help his parents, Gabriel stood right up.",
+      "text_tet": "Wainhira loro-matan sa'e aas liu, ninia inan-aman serbisu maka'as hodi kuu fuan kafe ho luhu maski tempu manas. Ho hakarak atu ajuda ninia inan-aman, Gabriel hamriik lalais."
+    },
+    {
+      "page": 3,
+      "image": "images/stories/story_03/page3.webp",
+      "text_ko": "가브리엘은 서둘러 열매를 따다가 아직 덜 익은 초록 커피 열매까지 바구니에 섞어 넣었어요. 실수를 깨닫고 살짝 풀이 죽었지만, 포기하지 않기로 마음먹었지요.",
+      "text_en": "Hurrying to pick cherries, Gabriel accidentally mixed unripe green coffee berries into his basket too. He felt a little discouraged when he noticed his mistake, yet decided not to give up.",
+      "text_tet": "Haka'as aan atu kuu fuan, Gabriel mos kahur fuan kafe matak nebe seidauk tasak iha nia luhu laran. Nia sente triste uitoan wainhira haree sala neba, maibe deside atu la rende."
+    },
+    {
+      "page": 4,
+      "image": "images/stories/story_03/page4.webp",
+      "text_ko": "가브리엘은 스스로 마음을 다잡고 부모님께 다가가 잘 익은 빨간 열매를 고르는 법을 차근차근 배웠어요. 손끝으로 만져 보며 익은 열매와 덜 익은 열매를 구분했지요.",
+      "text_en": "Gabriel gathered his determination, went to his parents, and carefully learned how to pick ripe red cherries. Touching them with his fingertips, he told ripe berries apart from unripe ones.",
+      "text_tet": "Gabriel hakaas aan, hakbesik ba ninia inan-aman, no aprende neneik oinsa hili fuan kafe mean nebe tasak ona. Nia kaer ho liman-fuan hodi hatene fuan tasak no fuan matak."
+    },
+    {
+      "page": 5,
+      "image": "images/stories/story_03/page5.webp",
+      "text_ko": "집중해서 열매를 고르자 가브리엘의 바구니가 빨갛게 잘 익은 커피 열매로 가득 찼어요. 스스로 노력해 해냈다는 생각에 가슴이 뿌듯했지요.",
+      "text_en": "Focusing closely as he picked, Gabriel's basket filled up with ripe red coffee cherries. His chest swelled with pride knowing he had succeeded through his own hard work.",
+      "text_tet": "Fokus hili fuan sira, Gabriel nia luhu nakonu ho fuan kafe mean nebe tasak diak. Nia sente orgulho iha laran tanba konsege liu husi ninia esforsu rasik."
+    },
+    {
+      "page": 6,
+      "image": "images/stories/story_03/page6.webp",
+      "text_ko": "부모님은 가브리엘의 성실한 노력을 따뜻하게 칭찬해 주셨어요. 가브리엘은 작은 일이라도 스스로 노력할 때 큰 기쁨이 찾아온다는 것을 배웠지요.",
+      "text_en": "His parents warmly praised Gabriel for his earnest effort. Gabriel learned that great joy comes when we put in our own effort, even in small tasks.",
+      "text_tet": "Inan-aman gaba Gabriel ho domin tanba ninia esforsu diak. Gabriel aprende katak ksolok boot mosu wainhira ita hakaas aan, maski ba serbisu kiik."
+    }
+  ],
+  "parent_question": {
+    "question_ko": "어려운 일이나 실수를 만났을 때, 가브리엘처럼 포기하지 않고 '스스로 노력(Hakaas aan)'하려면 어떤 마음이 필요할까요?",
+    "question_en": "When facing a hard task or a mistake, what kind of heart does it take not to give up and try hard like Gabriel?",
+    "question_tet": "Bainhira hasoru serbisu todan ka sala ida, laran oinsa mak presiza atu la rende no hakaas aan hanesan Gabriel?"
+  }
+}

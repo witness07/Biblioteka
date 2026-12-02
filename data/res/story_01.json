@@ -1,0 +1,56 @@
+{
+  "id": "story_01",
+  "reading_time": "5 min",
+  "title_ko": "아타우로 섬의 아기 바다거북과 루이",
+  "title_en": "Baby Sea Turtle and Rui on Atauro Island",
+  "title_tet": "Lenuk Tasi iha Ilha Atauro ho Rui",
+  "scenes": [
+    {
+      "page": 1,
+      "image": "images/stories/story_01/page1.webp",
+      "text_ko": "이른 아침, 아타우로 섬의 맑은 해변에서 루이는 부모님이 쓰시는 고기잡이 그물을 살펴보며 신나게 놀고 있었어요. 바닷바람이 불고 잔잔한 파도가 흰 모래사장에 부드럽게 밀려왔지요.",
+      "text_en": "Early in the morning on the clear beach of Atauro Island, Rui was happily playing while checking his parents' fishing nets. A sea breeze blew, and gentle waves rolled softly onto the white sand.",
+      "text_tet": "Dader-sedo iha tasi-ibun moos Ilha Atauro, Rui halimar ho kontente hodi haree ninia inan-aman sira-nia rede kail. Anin tasi huu, no laloran kiik sira baku neneik iha rai-henek mutin."
+    },
+    {
+      "page": 2,
+      "image": "images/stories/story_01/page2.webp",
+      "text_ko": "그때 바위 틈 근처에서 작은 움직임이 보였어요. 가까이 가 보니 버려진 그물 조각에 앞지느러미가 걸려 움직이지 못하는 아기 바다거북 한 마리가 있었지요.",
+      "text_en": "Then Rui saw a small movement near a gap between the rocks. Walking closer, he found a baby sea turtle trapped by its flipper in a piece of discarded net, unable to move.",
+      "text_tet": "Iha tempu neba, Rui haree buat kiik ida book aan besik fatuk kuak. Nia hakbesik liu, no hetan lenuk tasi oan ida nebe ninia liman-fatin kesi iha tali rede rahun nebe soe tiha, la bele book aan."
+    },
+    {
+      "page": 3,
+      "image": "images/stories/story_01/page3.webp",
+      "text_ko": "루이가 손을 뻗자 아기 바다거북은 깜짝 놀라 등딱지 안으로 몸을 웅크렸어요. 루이는 거북이가 무서워하지 않도록 조용히 앉아 다정한 목소리로 작은 노래를 불러 주었지요.",
+      "text_en": "When Rui reached out his hand, the baby sea turtle got startled and pulled its body inside its shell. So the turtle would not be afraid, Rui sat quietly and sang a gentle little song.",
+      "text_tet": "Bainhira Rui lolo liman, lenuk tasi oan hakfodak no dada ninia isin tama ba nia kulit. Atu lenuk tasi la tauk, Rui tuur hakmatek no hananu knananuk kiik ida ho lian mamar."
+    },
+    {
+      "page": 4,
+      "image": "images/stories/story_01/page4.webp",
+      "text_ko": "아기 거북이가 조금씩 마음을 놓자 루이는 손톱깎이와 손으로 그물 실을 한 올씩 조심스럽게 풀어냈어요. 거북이의 작은 지느러미에 상처가 나지 않도록 아주 천천히 움직였지요.",
+      "text_en": "As the little turtle slowly began to relax, Rui carefully loosened the net threads one by one with his fingers and nail clippers. He moved very slowly so the turtle's small flipper would not get hurt.",
+      "text_tet": "Bainhira lenuk tasi oan komesa hakmatek uitoan-uitoan, Rui hamamar tali rede ida-idak ho kuidadu hodi uza liman no korta-kukun. Nia book aan neneik tebes atu la hakanek lenuk tasi nia liman-fatin kiik."
+    },
+    {
+      "page": 5,
+      "image": "images/stories/story_01/page5.webp",
+      "text_ko": "마침내 그물에서 풀려난 아기 바다거북은 파도를 타고 푸른 바다로 헤엄쳐 나갔어요. 물속으로 들어가기 전, 거북이는 고개를 돌려 루이를 반갑게 바라보았지요.",
+      "text_en": "Finally freed from the net, the baby sea turtle swam out into the blue ocean riding the waves. Before slipping beneath the water, the turtle turned its head and looked back at Rui warmly.",
+      "text_tet": "Ikusmai livre husi rede, lenuk tasi oan nani ba tasi azur hodi tuir laloran. Antes tama ba bee laran, lenuk tasi fila ulun no hateke fali ba Rui ho domin."
+    },
+    {
+      "page": 6,
+      "image": "images/stories/story_01/page6.webp",
+      "text_ko": "루이는 바다와 함께 살아가는 우리 주변의 생명을 지키는 일이 얼마나 소중한지 마음 깊이 느꼈어요. 다음에도 해변을 찾을 때마다 바다를 깨끗이 아끼겠다고 다짐했지요.",
+      "text_en": "Rui felt deep in his heart how precious it is to protect the living creatures around us that share the sea. He promised that every time he visited the beach again, he would care for and keep the sea clean.",
+      "text_tet": "Rui sente iha laran kle'an katak importante tebes atu proteje moris hotu iha ita-nia sorin nebe moris hamutuk ho tasi. Nia promete katak kada fila ba tasi-ibun, nia sei kuida no halo tasi moos."
+    }
+  ],
+  "parent_question": {
+    "question_ko": "우리가 자연에서 만나는 소중한 동물이 어려움에 처했을 때, 루이처럼 도울 수 있는 방법은 무엇일까요?",
+    "question_en": "When precious animals we meet in nature face difficulty, what are ways we can help like Rui?",
+    "question_tet": "Bainhira animál folin-boot nebe ita hasoru iha natureza hasoru susar, oinsa mak ita bele ajuda hanesan Rui?"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "story_05",
+  "reading_time": "5 min",
+  "title_ko": "학교 운동장의 축구공과 정직한 약속",
+  "title_en": "Soccer Ball and an Honest Promise at School",
+  "title_tet": "Bola Futebol no Labarik nebee Fiar Aan iha Eskola",
+  "scenes": [
+    {
+      "page": 1,
+      "image": "images/stories/story_05/page1.webp",
+      "text_ko": "수업이 끝난 뒤, 페드로는 푸른 초등학교 운동장에서 친구들과 신나게 축구를 하며 뛰놀았어요. 맑은 하늘 아래 웃음소리가 가득했지요.",
+      "text_en": "After classes ended, Pedro ran and played soccer excitedly with his friends on the green elementary school field. Laughter filled the air beneath the clear sky.",
+      "text_tet": "Depois de aula remata, Pedro halai no halimar futebol ho kontente hamutuk ho kolega sira iha kampu eskola nian. Lian hamnasa nakonu iha lalehan moos nia okos."
+    },
+    {
+      "page": 2,
+      "image": "images/stories/story_05/page2.webp",
+      "text_ko": "페드로가 힘껏 찬 공이 높게 날아가더니 그만 교실 창문 유리창을 깨뜨리고 말았어요. 순간 운동장이 조용해지며 가슴이 쿵 내려앉았지요.",
+      "text_en": "The ball Pedro kicked hard flew high and ended up breaking a glass window of the classroom. For a moment the field went quiet, and his heart sank.",
+      "text_tet": "Bola nebe Pedro tebe maka'as semo aas no ikusmai baku tohar vidru janela sala aula nian. Iha tempu badak, kampu sai nonook no ninia fuan monu tun."
+    },
+    {
+      "page": 3,
+      "image": "images/stories/story_05/page3.webp",
+      "text_ko": "아무도 못 본 것 같아 몰래 도망칠까 마음이 흔들렸어요. 하지만 스스로에게 정직하고 바른 사람이 되고 싶다는 생각이 떠올랐지요.",
+      "text_en": "Thinking no one had seen, his heart wavered about sneaking away. Yet the thought of wanting to be honest and upright with himself came to mind.",
+      "text_tet": "Hanoin katak la iha ema ida haree, ninia fuan nakdedar atu halai sees. Maibe hanoin atu sai ema nebe loloos no fiar aan mosu iha nia neon."
+    },
+    {
+      "page": 4,
+      "image": "images/stories/story_05/page4.webp",
+      "text_ko": "페드로는 용기를 내어 선생님과 친구들 앞에 서서 자신이 공을 잘못 차 창문을 깼다고 솔직히 말했어요. 떨리는 목소리였지만 거짓말하지 않았지요.",
+      "text_en": "Summoning his courage, Pedro stood before his teacher and friends and honestly said he had broken the window by kicking the ball too hard. His voice trembled, yet he did not tell a lie.",
+      "text_tet": "Halibur aten-brani, Pedro hamriik iha mestre no kolega sira-nia oin no koalia ho loloos katak nia baku tohar janela tanba tebe bola. Nia lian nakdedar, maibe la koalia bosok."
+    },
+    {
+      "page": 5,
+      "image": "images/stories/story_05/page5.webp",
+      "text_ko": "페드로의 솔직한 고백에 친구들도 함께 다가와 조각을 치우고 주변을 깨끗이 정리했어요. 서로 도우며 잘못을 바로잡는 마음이 모였지요.",
+      "text_en": "Moved by Pedro's honest confession, his friends also came over to clear the pieces and tidy up the area around it. Together they shared the effort to set things right.",
+      "text_tet": "Tanba Pedro nia konfisaun loloos, kolega sira mos hakbesik hodi hamoos rahun no arranja fatin iha sorin. Sira ajuda malu hodi hadia sala neba."
+    },
+    {
+      "page": 6,
+      "image": "images/stories/story_05/page6.webp",
+      "text_ko": "진실을 말한 뒤 페드로의 마음은 한결 가볍고 편안해졌어요. 정직함이 친구들과의 믿음을 더 단단하게 만든다는 소중한 약속을 마음에 새겼지요.",
+      "text_en": "After telling the truth, Pedro's heart felt much lighter and at peace. He kept in his heart the precious promise that honesty makes trust with friends even stronger.",
+      "text_tet": "Depois de koalia lia-loos, Pedro nia fuan sai kmaan no hakmatek liu. Nia rai iha fuan promesa folin-boot katak loloos halo fiar malu ho kolega sira sai metin liu tan."
+    }
+  ],
+  "parent_question": {
+    "question_ko": "솔직하게 진실을 말하기 두려울 때, 페드로처럼 용기를 내어 정직하게 행동하면 어떤 좋은 점이 있을까요?",
+    "question_en": "When you feel afraid to tell the truth honestly, what good things happen when you show courage and act honestly like Pedro?",
+    "question_tet": "Wainhira ita tauk atu koalia lia-loos, buat diak saida mak mosu wainhira ita hatudu aten-brani no halo tuir lia-loos hanesan Pedro?"
+  }
+}
