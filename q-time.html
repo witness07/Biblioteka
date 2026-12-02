@@ -450,7 +450,6 @@
       white-space: pre-line;
     }
 
-    /* Scripture Passage Box (Tetun / NLT English) */
     .qt-card--scripture {
       background: var(--qt-scripture-bg);
       border-color: var(--qt-scripture-border);
@@ -494,7 +493,6 @@
       color: #475569;
     }
 
-    /* Theological Insight */
     .qt-card--insight {
       background: var(--qt-insight-bg);
       border-color: var(--qt-insight-border);
@@ -507,7 +505,6 @@
       color: #92400e;
     }
 
-    /* Meditation */
     .qt-card--meditation {
       background: #ffffff;
       border-color: #cbd5e1;
@@ -521,7 +518,6 @@
       color: #115e59;
     }
 
-    /* Reflection Questions */
     .qt-card--questions {
       background: var(--qt-question-bg);
       border-color: var(--qt-question-border);
@@ -571,7 +567,6 @@
       margin-top: 0.12rem;
     }
 
-    /* Prayer */
     .qt-card--prayer {
       background: linear-gradient(180deg, var(--qt-prayer-bg) 0%, #ffffff 100%);
       border-color: var(--qt-prayer-border);
@@ -709,7 +704,6 @@
         </div>
       </div>
 
-      <!-- 그날의 성경 본문 (Tetun JSON / NLT API) -->
       <section id="scriptureSection" class="hidden qt-section-card qt-card--scripture">
         <div class="qt-section-header">
           <div class="qt-section-heading-left">
@@ -728,7 +722,6 @@
         <p id="scriptureStatusNote" class="hidden qt-scripture-note"></p>
       </section>
 
-      <!-- 1. 신학 인사이트 -->
       <section id="insightSection" class="qt-section-card qt-card--insight">
         <div class="qt-section-header">
           <div class="qt-section-heading-left">
@@ -743,7 +736,6 @@
         <p id="devotionInsight" class="qt-prose"></p>
       </section>
 
-      <!-- 2. 묵상 본문 -->
       <section id="meditationSection" class="qt-section-card qt-card--meditation">
         <div class="qt-section-header">
           <div class="qt-section-heading-left">
@@ -758,7 +750,6 @@
         <div id="devotionMeditation" class="qt-prose"></div>
       </section>
 
-      <!-- 3. 묵상 질문 -->
       <section id="questionsSection" class="qt-section-card qt-card--questions">
         <div class="qt-section-header">
           <div class="qt-section-heading-left">
@@ -773,7 +764,6 @@
         <ol id="devotionQuestions" class="qt-question-list"></ol>
       </section>
 
-      <!-- 4. 기도문 -->
       <section id="prayerSection" class="qt-section-card qt-card--prayer">
         <div class="qt-section-header">
           <div class="qt-section-heading-left">
@@ -795,7 +785,6 @@
     const TETUN_BIBLE_URL = './data/res/tetun_bible.json';
     const TARGET_MONTH = 12;
 
-    // bible.html과 동일한 66권 메타데이터 (Bolls API num 및 NLT 책명 포함)
     const BIBLE_BOOKS = [
       { num: 1, code: "GEN", name: "Jénesis", nlt: "Genesis" },
       { num: 2, code: "EXO", name: "Ézodu", nlt: "Exodus" },
@@ -870,14 +859,14 @@
     let devotions = [];
     let dateToIndex = new Map();
     let selectedIndex = 0;
-    let currentLang = 'tet'; // 'tet' | 'en'
+    let currentLang = 'tet';
     let scriptureOnlyView = false;
     let scriptureRenderSeq = 0;
     let calYear = 2026;
     let calMonth = TARGET_MONTH - 1;
 
     let tetunBibleCache = null;
-    const englishChapterCache = {}; // { "JHN_1": { version: "NLT", verses: { "1": "..." } } }
+    const englishChapterCache = {};
 
     const LABELS = {
       tet: {
@@ -957,7 +946,6 @@
       return allowed.size > 0 ? allowed : null;
     }
 
-    // bible.html과 동일한 data/res/tetun_bible.json 로드
     async function loadTetunBible() {
       if (tetunBibleCache) return tetunBibleCache;
       const res = await fetch(TETUN_BIBLE_URL, { cache: 'no-store' });
@@ -977,7 +965,6 @@
       return chapData.verses && typeof chapData.verses === 'object' ? chapData.verses : chapData;
     }
 
-    // bible.html과 동일한 방식: Bolls NLT API 우선, 실패 시 bible-api.com(WEB) 폴백
     async function fetchEnglishChapter(bookMeta, chapNum) {
       const cacheKey = `${bookMeta.code}_${chapNum}`;
       if (englishChapterCache[cacheKey]) {
@@ -1175,6 +1162,39 @@
         calYear = 2026;
         calMonth = TARGET_MONTH - 1;
       }
+    }
+
+    function getTodayIsoDate() {
+      const now = new Date();
+      return formatIsoDate(now.getFullYear(), now.getMonth(), now.getDate());
+    }
+
+    function findInitialIndexBySystemDate() {
+      if (!devotions.length) return 0;
+
+      const now = new Date();
+      const localTodayIso = getTodayIsoDate();
+
+      // 1) 시스템 연-월-일이 정확히 일치하는 항목 우선
+      if (dateToIndex.has(localTodayIso)) {
+        return dateToIndex.get(localTodayIso);
+      }
+
+      // 2) JSON 연도가 시스템 연도와 다를 수 있으므로 같은 월-일(MM-DD) 매칭
+      const todayMonth = now.getMonth() + 1;
+      const todayDay = now.getDate();
+      if (todayMonth === TARGET_MONTH) {
+        for (let i = 0; i < devotions.length; i++) {
+          const iso = devotions[i]?.mappedDate || '';
+          const parts = iso.split('-').map(Number);
+          if (parts.length === 3 && parts[1] === todayMonth && parts[2] === todayDay) {
+            return i;
+          }
+        }
+        return Math.min(Math.max(todayDay - 1, 0), devotions.length - 1);
+      }
+
+      return 0;
     }
 
     function setLanguage(lang) {
@@ -1426,8 +1446,16 @@
           devotions = Array.isArray(data.devotionals) ? data.devotionals : [];
         }
 
-        selectedIndex = 0;
         normalizeAndIndexDevotions();
+        selectedIndex = findInitialIndexBySystemDate();
+
+        const activeEntry = devotions[selectedIndex];
+        if (activeEntry?.mappedDate) {
+          const [y, m] = activeEntry.mappedDate.split('-').map(Number);
+          calYear = y;
+          calMonth = m - 1;
+        }
+
         renderDevotion();
       } catch (err) {
         console.error('Q-Time load error:', err);
