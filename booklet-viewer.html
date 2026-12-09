@@ -42,6 +42,7 @@
       font-family: var(--font-sans);
       line-height: 1.72;
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       flex-direction: column;
     }
@@ -54,7 +55,7 @@
       background: rgba(255, 253, 249, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border-subtle);
-      padding: 0.5rem 1rem;
+      padding: 0.45rem 1rem;
       flex-shrink: 0;
     }
 
@@ -211,14 +212,14 @@
       flex: 1;
       max-width: 1060px;
       width: 100%;
-      margin: 0.85rem auto 0.5rem;
+      margin: 0.75rem auto 0.45rem;
       padding: 0 1rem;
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
 
-    /* Book Page Sheet (Mobile Portrait Default) */
+    /* Book Page Sheet (Mobile & Tablet Portrait Default) */
     .book-page {
       background: linear-gradient(180deg, var(--bg-page) 0%, var(--bg-page-alt) 100%);
       border: 1px solid var(--border-subtle);
@@ -228,7 +229,7 @@
         -6px 0 0 #E5DEC9,
         -7px 0 0 #D5CCB8,
         0 12px 28px rgba(30, 41, 59, 0.09);
-      padding: 1.5rem 1.35rem;
+      padding: 1.35rem 1.3rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -256,7 +257,7 @@
       box-shadow:
         -6px 0 0 #141C28,
         0 14px 32px rgba(15, 23, 42, 0.18);
-      padding: 2.25rem 1.75rem;
+      padding: 2rem 1.65rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -273,7 +274,7 @@
       text-transform: uppercase;
       padding: 0.28rem 0.75rem;
       border-radius: 999px;
-      margin-bottom: 1.15rem;
+      margin-bottom: 1.05rem;
     }
 
     .cover-title {
@@ -286,14 +287,14 @@
     .cover-subtitle {
       font-size: 0.98rem;
       color: #CBD5E1;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.35rem;
     }
 
     .cover-divider {
       width: 56px;
       height: 3px;
       background: #D4A373;
-      margin-bottom: 1.2rem;
+      margin-bottom: 1.1rem;
     }
 
     .cover-meta {
@@ -303,7 +304,7 @@
     }
 
     .cover-start-btn {
-      margin-top: 1.5rem;
+      margin-top: 1.35rem;
       align-self: flex-start;
       background: #D4A373;
       color: #1E293B;
@@ -333,8 +334,8 @@
       text-transform: uppercase;
       color: var(--text-muted);
       border-bottom: 1px solid var(--border-subtle);
-      padding-bottom: 0.5rem;
-      margin-bottom: 0.95rem;
+      padding-bottom: 0.45rem;
+      margin-bottom: 0.85rem;
     }
 
     .page-running-header span:first-child {
@@ -347,8 +348,8 @@
       font-size: 1.28rem;
       color: var(--accent-navy);
       line-height: 1.35;
-      margin-bottom: 0.9rem;
-      padding-bottom: 0.55rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.5rem;
       border-bottom: 1px solid rgba(214, 195, 174, 0.55);
     }
 
@@ -358,8 +359,8 @@
       border: 1px solid rgba(139, 94, 52, 0.18);
       border-left: 4px solid var(--accent-gold);
       border-radius: 0 10px 10px 0;
-      padding: 0.85rem 1.05rem;
-      margin-bottom: 1rem;
+      padding: 0.8rem 1rem;
+      margin-bottom: 0.9rem;
       font-size: 0.9rem;
       line-height: 1.62;
       color: var(--accent-navy);
@@ -376,8 +377,8 @@
       background: #FFFBF2;
       border: 1px dashed #CFA97E;
       border-radius: 10px;
-      padding: 0.75rem 0.95rem;
-      margin-bottom: 0.9rem;
+      padding: 0.7rem 0.9rem;
+      margin-bottom: 0.85rem;
     }
 
     .meditation-hint-label {
@@ -389,7 +390,7 @@
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: var(--accent-gold-dark);
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.25rem;
     }
 
     .meditation-hint-text {
@@ -399,7 +400,7 @@
     }
 
     .meditation-hint-sub {
-      margin-top: 0.35rem;
+      margin-top: 0.3rem;
       font-size: 0.8rem;
       color: var(--text-muted);
       font-style: italic;
@@ -409,11 +410,11 @@
     .page-body {
       font-size: 0.97rem;
       color: var(--text-main);
-      margin-bottom: 1rem;
+      margin-bottom: 0.9rem;
     }
 
     .page-body p {
-      margin-bottom: 0.8rem;
+      margin-bottom: 0.75rem;
     }
 
     .page-body p:last-child {
@@ -422,7 +423,7 @@
 
     .page-body strong {
       display: block;
-      margin-top: 0.9rem;
+      margin-top: 0.85rem;
       margin-bottom: 0.25rem;
       padding: 0.35rem 0.65rem;
       background-color: rgba(139, 94, 52, 0.08);
@@ -443,15 +444,15 @@
       background: #F8F7F4;
       border: 1px solid #E2DDD4;
       border-radius: 10px;
-      padding: 0.85rem 1rem;
-      margin-bottom: 1rem;
+      padding: 0.8rem 0.95rem;
+      margin-bottom: 0.9rem;
     }
 
     .infographic-header {
       font-size: 0.82rem;
       font-weight: 700;
       color: var(--accent-navy);
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.55rem;
     }
 
     .info-compare-grid {
@@ -516,7 +517,7 @@
     .takeaway-box {
       background: linear-gradient(135deg, var(--bg-takeaway) 0%, #FAF6EE 100%);
       border-radius: 10px;
-      padding: 0.8rem 1.05rem;
+      padding: 0.75rem 1rem;
       border: 1px solid var(--accent-gold-light);
       box-shadow: 0 2px 6px rgba(30, 41, 59, 0.04);
     }
@@ -531,7 +532,7 @@
       background: rgba(255, 255, 255, 0.75);
       padding: 0.12rem 0.5rem;
       border-radius: 999px;
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.25rem;
     }
 
     .takeaway-text {
@@ -547,21 +548,26 @@
       font-family: var(--font-serif);
       font-size: 0.78rem;
       color: var(--text-muted);
-      margin-top: 0.75rem;
-      padding-top: 0.45rem;
+      margin-top: 0.65rem;
+      padding-top: 0.4rem;
       border-top: 1px dashed var(--border-subtle);
     }
 
     /* Bottom Navigation Bar (Prev / Next) */
     .book-nav-bar {
+      position: sticky;
+      bottom: 0;
+      z-index: 90;
       max-width: 1060px;
       width: 100%;
-      margin: 0 auto 0.85rem;
-      padding: 0.35rem 1rem;
+      margin: 0 auto;
+      padding: 0.5rem 1rem calc(0.55rem + env(safe-area-inset-bottom, 0px));
+      background: rgba(239, 236, 230, 0.95);
+      backdrop-filter: blur(6px);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
+      gap: 0.75rem;
       flex-shrink: 0;
     }
 
@@ -569,7 +575,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      padding: 0.55rem 1.1rem;
+      padding: 0.52rem 1.05rem;
       border-radius: 9px;
       font-size: 0.86rem;
       font-weight: 700;
@@ -579,6 +585,7 @@
       background: #FFFFFF;
       color: var(--accent-navy);
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+      white-space: nowrap;
     }
 
     .nav-page-btn.primary {
@@ -617,35 +624,38 @@
     }
 
     /* =====================================================================
-       DESKTOP / TABLET LANDSCAPE VIEWPORT FIT (Zero Vertical Scroll)
-       Wider open-book landscape aspect ratio on screens >= 900px
+       DESKTOP / TABLET LANDSCAPE VIEWPORT FIT (Dynamic Viewport 100dvh)
+       Wider open-book landscape aspect ratio on screens >= 900px & >= 560px tall
        ===================================================================== */
-    @media (min-width: 900px) {
+    @media (min-width: 900px) and (min-height: 560px) {
       body {
         height: 100vh;
+        height: 100dvh;
         overflow: hidden;
       }
 
       .book-stage {
         flex: 1;
         min-height: 0;
-        margin: 0.75rem auto 0.5rem;
+        margin: 0.55rem auto 0.25rem;
         justify-content: stretch;
       }
 
       .cover-page {
         height: 100%;
-        padding: 2.5rem 3rem;
+        padding: 2rem 2.75rem;
         justify-content: center;
+        overflow-y: auto;
       }
 
       .cover-title {
-        font-size: 2.15rem;
+        font-size: 2.05rem;
       }
 
       .book-page {
         height: 100%;
-        padding: 1.5rem 2.2rem 1.15rem;
+        min-height: 0;
+        padding: 1.2rem 2rem 0.85rem;
         border-radius: 14px;
         box-shadow:
           0 14px 36px rgba(30, 41, 59, 0.1),
@@ -658,7 +668,7 @@
         min-height: 0;
         display: grid;
         grid-template-columns: 1.18fr 0.82fr;
-        gap: 2.25rem;
+        gap: 2rem;
         align-items: stretch;
         overflow-y: auto;
         padding-right: 0.4rem;
@@ -684,7 +694,7 @@
         display: flex;
         flex-direction: column;
         justify-content: flex-start;
-        padding-right: 1.75rem;
+        padding-right: 1.5rem;
         border-right: 1px solid var(--border-subtle);
       }
 
@@ -696,33 +706,33 @@
       }
 
       .chapter-title {
-        font-size: 1.38rem;
-        margin-bottom: 0.95rem;
+        font-size: 1.32rem;
+        margin-bottom: 0.8rem;
       }
 
       .scripture-box {
-        margin-bottom: 0.9rem;
-        font-size: 0.89rem;
-        padding: 0.9rem 1.1rem;
+        margin-bottom: 0.8rem;
+        font-size: 0.88rem;
+        padding: 0.8rem 1rem;
       }
 
       .page-body {
-        font-size: 0.95rem;
-        line-height: 1.7;
-        margin-bottom: 0.9rem;
+        font-size: 0.94rem;
+        line-height: 1.66;
+        margin-bottom: 0.8rem;
       }
 
       .page-body p {
-        margin-bottom: 0.72rem;
+        margin-bottom: 0.68rem;
       }
 
       body.lang-en .page-body {
-        font-size: 0.91rem;
+        font-size: 0.9rem;
       }
 
       .infographic-box {
-        margin-bottom: 0.75rem;
-        padding: 0.75rem 0.9rem;
+        margin-bottom: 0.7rem;
+        padding: 0.7rem 0.85rem;
       }
 
       .info-compare-grid {
@@ -731,12 +741,20 @@
 
       .takeaway-box {
         margin-top: auto;
-        padding: 0.75rem 1rem;
+        padding: 0.68rem 0.95rem;
       }
 
       .page-folio {
-        margin-top: 0.65rem;
-        padding-top: 0.4rem;
+        margin-top: 0.5rem;
+        padding-top: 0.35rem;
+        flex-shrink: 0;
+      }
+
+      .book-nav-bar {
+        position: static;
+        background: transparent;
+        backdrop-filter: none;
+        padding: 0.3rem 1rem 0.55rem;
       }
     }
 
@@ -760,6 +778,7 @@
       width: 320px;
       max-width: 88vw;
       height: 100vh;
+      height: 100dvh;
       background: #FFFFFF;
       z-index: 210;
       box-shadow: -6px 0 24px rgba(0, 0, 0, 0.12);
@@ -959,7 +978,7 @@
         }
         renderCurrentPage();
         renderToc();
-        if (window.innerWidth < 900) {
+        if (window.innerWidth < 900 || window.innerHeight < 560) {
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }
       }
