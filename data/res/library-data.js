@@ -64,9 +64,7 @@ const BOOKS_DATABASE = [
     // [신간 도서 (isNew: true)]
     // ======================================================================
    
-    
-   
-    {
+   {
         id: 1012,
         publisherId: "pub-2",
         isNew: true,
@@ -77,6 +75,30 @@ const BOOKS_DATABASE = [
         coverImage: "images/q-book-cover.jpeg",
         customUrl: "q-time.html"
     },
+    {
+        id: 1040,
+        publisherId: "pub-2",
+        isNew: true,
+        title: "Kmaan Bainhira Fuan Nakukun (Comfort When the Heart Is Dark)",
+        author: "S&J Press",
+        issueLabel: "Foun • Esperansa 2",
+        description: "Liafuan kmaan no esperansa hosi Maromak nia Liafuan ba sarani foun sira nebee hasoru laran-susar, tauk, mesak, laran-kraik no kalan nakukun.",
+        coverImage: "images/bookLet/bl-hope-02.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-2.json"
+    },
+    {
+        id: 1039,
+        publisherId: "pub-2",
+        isNew: true,
+        title: "Esperansa iha Tempu Difisil (Hope in Difficult Times)",
+        author: "S&J Press",
+        issueLabel: "Foun • Esperansa 1",
+        description: "Guia disipuladu no ksolok ba sarani foun sira kona-ba oinsá hetan esperansa, pasiensia, haraik aan, komunhaun no promesa lalehan foun iha tempu susar laran.",
+        coverImage: "images/bookLet/bl-hope-01.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-1.json"
+    },
+   
+    
     {
         id: 1024,
         publisherId: "pub-3",
@@ -89,28 +111,7 @@ const BOOKS_DATABASE = [
         customUrl: "story.html?book=story_01&pub=pub-3"
     },
     // library-data.js 내 BOOKS_DATABASE 배열의 [신간 도서 (isNew: true)] 구간에 추가
-    {
-        id: 1029,
-        publisherId: "pub-2",
-        isNew: true,
-        title: "Sé mak Maromak? (Who Is God?)",
-        author: "S&J Press",
-        issueLabel: "Foun • Livru 1",
-        description: "Guia disipuladu ba sarani foun sira kona-ba Maromak Kriador, santidade, domin, soberania, Trindade no moris nu'udar oan Maromak nian iha lian Tetun no Inglés.",
-        coverImage: "images/bookLet/bl-image-01.webp",
-        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-1.json"
-    },
-    {
-        id: 1013,
-        publisherId: "pub-2",
-        isNew: true,
-        title: "Atributu sira Maromak nian (The Attributes of God)",
-        author: "Arthur W. Pink",
-        issueLabel: "Livru Kiik • #01",
-        description: "Estudu teolójiku kona-ba Maromak nia karakter no perfeisaun sira (soberania, santidade, domin, grasa no fidelidade) iha lian Tetun no Inglés.",
-        coverImage: "images/bookLet/booklet_01.jpg",
-        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet_01.json"
-    },
+  
   
    
     
@@ -118,7 +119,63 @@ const BOOKS_DATABASE = [
     // ======================================================================
     // [지난 출판물 (isNew: false)]
     // ======================================================================
-     {
+      {
+        id: 1029,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Sé mak Maromak? (Who Is God?)",
+        author: "S&J Press",
+        issueLabel: "Foun • Livru 1",
+        description: "Guia disipuladu ba sarani foun sira kona-ba Maromak Kriador, santidade, domin, soberania, Trindade no moris nu'udar oan Maromak nian iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/bl-image-01.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-d-1.json"
+    },
+   {
+        id: 1041,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Manán Tauk no Preokupasaun (Hope in Difficult Times — Book 3)",
+        author: "S&J Press",
+        issueLabel: "Foun • Esperansa 3",
+        description: "Guia disipuladu no esperansa ba sarani foun sira kona-ba orasaun iha tempu susar, obediensia ba Liafuan, arrependimentu, perdaun, agradese, manaan tentasaun no servidu ba maluk sira.",
+        coverImage: "images/bookLet/bl-hope-03.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-3.json"
+    },
+    {
+        id: 1013,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Atributu sira Maromak nian (The Attributes of God)",
+        author: "Arthur W. Pink",
+        issueLabel: "Livru Kiik • #01",
+        description: "Estudu teolójiku kona-ba Maromak nia karakter no perfeisaun sira (soberania, santidade, domin, grasa no fidelidade) iha lian Tetun no Inglés.",
+        coverImage: "images/bookLet/booklet_01.jpg",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet_01.json"
+    },
+    {
+        id: 1043,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Hamrik Metin iha Komunidade — Livru 5 (Standing Firm in Community — Book 5)",
+        author: "S&J Press",
+        issueLabel: "Foun • Esperansa 5",
+        description: "Guia disipuladu no esperansa ba sarani foun sira kona-ba halibur hamutuk, lori malu nia todan, unidade iha haraik aan, servi malu, tau matan ba maluk, foo korajen loro-loron, adorasaun no lao hamutuk too rohan.",
+        coverImage: "images/bookLet/bl-hope-05.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-5.json"
+    },
+
+    {
+        id: 1042,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Fiar Bainhira La Komprende — Livru 4 (Faith When We Do Not Understand — Book 4)",
+        author: "S&J Press",
+        issueLabel: "Foun • Esperansa 4",
+        description: "Guia disipuladu no esperansa ba sarani foun sira kona-ba tuir Jesus bainhira familia la komprende, evanjelhu loos, dixernimentu, fidelidade Kristu nian, espera ho fiar, aten brani no tahan too rohan.",
+        coverImage: "images/bookLet/bl-hope-04.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-4.json"
+    },
+    {
     id: 1023,
     publisherId: "pub-2",
     isNew: false,
