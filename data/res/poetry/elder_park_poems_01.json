@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "id": "elder_park_poems_01",
+    "title_en": "A Pilgrim's Path Filled with Grace",
+    "title_tet": "Dalan Peregrinu nian nebee Nakonu ho Grasa",
+    "author": "Elder Heeseop Park",
+    "date": "2026-12-24",
+    "total_poems": 36,
+    "parts": {
+      "1": {
+        "title_en": "Part I · The Throne of Grace and Unshaken Promise",
+        "title_tet": "Parte I · Kadeira Grasa no Promesa Metin",
+        "range": "1–14"
+      },
+      "2": {
+        "title_en": "Part II · A Cloud of Witnesses, Steps of Faith",
+        "title_tet": "Parte II · Testemunha Sira no Hakat Fiar nian",
+        "range": "15–29"
+      },
+      "3": {
+        "title_en": "Part III · The Lord Who Walks Beside Us",
+        "title_tet": "Parte III · Nai nebee Lao iha Ita nia Sorin",
+        "range": "30–34"
+      },
+      "4": {
+        "title_en": "Part IV · Light Piercing the Dark, Christmas Joy",
+        "title_tet": "Parte IV · Naroman iha Nakukun, Ksolok Natal",
+        "range": "35–36"
+      }
+    }
+  },
+  "poems": [
+    {
+      "id": 1,
+      "part": 1,
+      "title_en": "The Lord Who Shook Ashdod",
+      "title_tet": "Nai Nebee Halo Asdod Nakdoko",
+      "scripture_en": "1 Samuel 5:1-5; Romans 12:1",
+      "scripture_tet": "1 Samuel 5:1-5; Roma 12:1",
+      "en": "The living hand of the Lord\nthat shook the land of Ashdod—\n\nYou broke the hollow idols down\nand revealed Your sovereign might.\n\nO God, still working here today,\nin holy awe and fear,\n\nI lay aside my will and pride\nand bow before Your throne,\n\nTo follow where Your purpose leads,\nmy life, a living sacrifice.",
+      "tet": "Nai nia liman moris\nnebee halo rai Asdod nakdoko—\n\nIta harahun estatu lulik falsu sira\nhodi hatudu Ita nia kbiit boot.\n\nO Maromak, nebee sei serbisu ohin loron,\nho respeitu no tauk santu,\n\nHau husik hau nia hakarak no foti aan\nhodi hakruuk iha Ita nia kadeira ukun oin,\n\nAtu lao tuir Ita nia planu,\nhau nia moris sai sakrifisiu moris."
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "title_en": "Before the Throne of Grace",
+      "title_tet": "Iha Kadeira Grasa nia Oin",
+      "scripture_en": "Hebrews 4:16",
+      "scripture_tet": "Ebreu 4:16",
+      "en": "Leaving all hesitation behind,\nI draw near with quiet boldness;\n\nBefore the throne of my Lord,\nmercy overflows without end.\n\nYour hand, so timely in every need,\nblesses me day after day.",
+      "tet": "Husik hela laran-rua hotu,\nhau hakbesik ho brani hakmatek;\n\nIha hau nia Nai nia kadeira oin,\nlaran-sadia suli la iha rohan.\n\nIta nia liman, nebee tulun iha tempu loos,\nharaik bensa mai hau loron ba loron."
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "title_en": "Lord of Eternal Salvation",
+      "title_tet": "Nai ba Maksoin Rohan-Laek",
+      "scripture_en": "Hebrews 5:9",
+      "scripture_tet": "Ebreu 5:9",
+      "en": "Lord, made perfect through suffering,\nYou became our eternal salvation;\n\nYou gather into Your embrace\nall who obey Your word.\n\nToday again I walk in awe of You\nand rest within Your joy.",
+      "tet": "Nai, nebee sai kompletu liuhosi terus,\nIta sai ami nia maksoin rohan-laek;\n\nIta halibur iha Ita nia hakuak\nema hotu nebee halo tuir Ita nia liafuan.\n\nOhin mos hau lao ho respeitu ba Ita\nhodi deskansa iha Ita nia ksolok laran."
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "title_en": "Tasting Your Good Word",
+      "title_tet": "Koko Ita nia Liafuan Diak",
+      "scripture_en": "Hebrews 6:5; 1 John 2:25",
+      "scripture_tet": "Ebreu 6:5; 1 Joao 2:25",
+      "en": "Tasting the goodness of Your word\nwith each returning dawn,\n\nI thank You for the grace\nof everlasting life You promised;\n\nToday I walk and lean upon\nthe living Lord alone.",
+      "tet": "Koko Ita nia liafuan nia diak\niha dadeer-saan foun ida-idak,\n\nHau fo obrigadu ba grasa\nmoris rohan-laek nebee Ita promete;\n\nOhin hau lao no sadere\nba Nai moris mesak deit."
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "title_en": "The Fruit of Enduring Hope",
+      "title_tet": "Fuan hosi Esperansa Nebee Metin",
+      "scripture_en": "Hebrews 6:11",
+      "scripture_tet": "Ebreu 6:11",
+      "en": "This is my earnest longing:\nto remain faithful in all things,\n\nTo live this given day\nwith wholehearted devotion,\n\nUntil the hope You placed in me\nbears lasting fruit at the end.",
+      "tet": "Ida-nee mak hau nia hakarak boot:\natu hela laran-metin iha buat hotu,\n\nAtu moris ohin loron nebee Ita fo\nho laran tomak no badinas,\n\nToo esperansa nebee Ita tau iha hau\nfo fuan metin iha rohan."
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "title_en": "A Promise Anchoring the Soul",
+      "title_tet": "Promesa Nebee Kaer Metin Klamar",
+      "scripture_en": "Hebrews 6:17-19",
+      "scripture_tet": "Ebreu 6:17-19",
+      "en": "Though earthly roads shift and tremble,\nYour purpose never changes.\n\nTo hold the heirs of Your promise\nclose within Your grace,\n\nYou sealed Your word with an oath\nthat stands forever firm.\n\nToday I carve Your faithfulness\ndeep within my chest;\n\nNo matter what fierce winds may blow,\nmy heart will not be moved—\n\nWith Your word as my anchor,\nI walk in steady peace.",
+      "tet": "Maski dalan rai nian muda no nakdoko,\nIta nia hakarak nunka troka.\n\nAtu kaer metin sira nebee simu promesa\nbesik iha Ita nia grasa laran,\n\nIta taka Ita nia liafuan ho juramentu\nnebee hamriik metin ba nafatin.\n\nOhin hau hakerek Ita nia laran-metin\nkleur iha hau nia fuan laran;\n\nMaski anin makaas saida deit huu,\nhau nia laran sei la nakdoko—\n\nHo Ita nia liafuan hanesan besi-baha,\nhau lao iha dame nebee metin."
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "title_en": "The One Who Intercedes for Me",
+      "title_tet": "Ida Nebee Harohan ba Hau",
+      "scripture_en": "Hebrews 7:25",
+      "scripture_tet": "Ebreu 7:25",
+      "en": "Trusting in You alone,\nI come before the Father;\n\nThe grace of full salvation\nseeps deep into my soul.\n\nBecause You live today\nto intercede for me,\n\nI lift a song of gratitude\nand walk a blessed life.",
+      "tet": "Fiar deit iha Ita,\nhau mai iha Aman nia oin;\n\nGrasa maksoin kompletu nian\ntama klean ba hau nia klamar.\n\nTanba ohin Ita moris\natu harohan ba hau,\n\nHau foti knananuk agradesimentu nian\nhodi lao iha moris nebee hetan bensa."
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "title_en": "Confession on a Holy Sunday Morning",
+      "title_tet": "Konfisaun iha Dadeer Domingu Santu",
+      "scripture_en": "1 Samuel 7:3; Psalm 27:8",
+      "scripture_tet": "1 Samuel 7:3; Salmo 27:8",
+      "en": "I cast out every empty idol\nlingering within my heart,\n\nAnd with my whole, undivided soul\nI turn back to You alone.\n\nOn this sacred Sunday morning,\nI seek only Your face.",
+      "tet": "Hau soe sai estatu falsu mamuk hotu\nnebee sei hela iha hau nia laran,\n\nNo ho klamar tomak nebee la fahe,\nhau fila fali ba Ita mesak deit.\n\nIha dadeer Domingu santu nee,\nhau buka deit Ita nia oin."
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "title_en": "The New Covenant Written Within",
+      "title_tet": "Aliansa Foun Hakerek iha Laran",
+      "scripture_en": "Hebrews 8:10",
+      "scripture_tet": "Ebreu 8:10",
+      "en": "Not on cold tablets of stone,\nbut on my mind and heart You wrote Your covenant.\n\nAs the grace that made me Yours\ngrows deeper every day,\n\nI will live in quiet obedience\nthrough all the hours of life.",
+      "tet": "Laos iha fatuk malirin leten,\nmaibe iha hau nia hanoin no laran Ita hakerek Ita nia aliansa.\n\nHanesan grasa nebee halo hau sai Ita nian\nsai klean liu loron ba loron,\n\nHau sei moris iha obediensia hakmatek\nliuhosi oras hotu hau nia moris nian."
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "title_en": "Peace Covered in Mercy",
+      "title_tet": "Dame Nebee Taka ho Laran-Sadia",
+      "scripture_en": "Hebrews 8:12",
+      "scripture_tet": "Ebreu 8:12",
+      "en": "Just as footprints traced in sand\nvanish beneath the tide,\n\nYou cover my unrighteous soul\nwith mercy deep and wide.\n\nHeld safe within Your arms,\nI will keep this peace forever.",
+      "tet": "Hanesan ain-fatin iha rai-henek leten\nlakon iha tasi-laloran okos,\n\nIta taka hau nia klamar nebee la loos\nho laran-sadia klean no luan.\n\nKaer seguru iha Ita nia liman laran,\nhau sei rai dame nee ba nafatin."
+    },
+    {
+      "id": 11,
+      "part": 1,
+      "title_en": "Faithful Steps in Fleeting Days",
+      "title_tet": "Hakat Laran-Metin iha Loron Badak",
+      "scripture_en": "Hebrews 9:27-28",
+      "scripture_tet": "Ebreu 9:27-28",
+      "en": "It is appointed for each life\nto set like the evening sun;\n\nSo I will not spend in vain\nthe gift of this single day.\n\nKeeping that coming hour\nwhen I shall see Your face,\n\nI walk this brief earth faithfully\nwith steady, humble steps;\n\nBefore the seat of judgment,\nit will not be fear, but glory—\n\nA life filled full with grace\nleads home along a blessed road.",
+      "tet": "Hatudu tiha ona ba moris ida-idak\natu monu hanesan loron-matan lokraik;\n\nNunee hau sei la uza saugati\nprezente ohin loron ida-nee.\n\nRai metin oras nebee atu mai\nbainhira hau sei haree Ita nia oin,\n\nHau lao iha rai badak nee ho laran-metin\nho hakat nebee metin no haraik aan;\n\nIha tesi-lia nia kadeira oin,\nlaiha tauk, maibe gloria deit—\n\nMoris nebee nakonu ho grasa\nlulu ba uma tuir dalan bensa nian."
+    },
+    {
+      "id": 12,
+      "part": 1,
+      "title_en": "The Way Opened by the Blood",
+      "title_tet": "Dalan Nebee Loke ho Raan",
+      "scripture_en": "Hebrews 10:19-22",
+      "scripture_tet": "Ebreu 10:19-22",
+      "en": "Where a soul bound fast in sin\ncould never dare to stand,\n\nWashed clean by the precious blood,\nthe way into the sanctuary opens wide;\n\nNow before the throne of grace,\nI step forward unafraid.",
+      "tet": "Iha fatin nebee klamar kesi metin iha sala\nnunka brani atu hamriik,\n\nFase moos ona ho raan murak,\ndalan ba fatin santu loke luan;\n\nAgora iha kadeira grasa nia oin,\nhau hakat ba oin la ho tauk."
+    },
+    {
+      "id": 13,
+      "part": 1,
+      "title_en": "The Promise at the End of Endurance",
+      "title_tet": "Promesa iha Pasiensia nia Rohan",
+      "scripture_en": "Hebrews 10:36",
+      "scripture_tet": "Ebreu 10:36",
+      "en": "Though fierce and raging billows\nrise up to block my way,\n\nIf I hold fast to Your word\nand quietly endure,\n\nAt last I shall receive with joy\nthe blessing that You promised.",
+      "tet": "Maski laloran makaas no boot\nsae hodi taka hau nia dalan,\n\nSe hau kaer metin Ita nia liafuan\nhodi tahan ho hakmatek,\n\nIha rohan hau sei simu ho ksolok\nbensa nebee Ita promete."
+    },
+    {
+      "id": 14,
+      "part": 1,
+      "title_en": "The Righteous Shall Live by Faith",
+      "title_tet": "Ema Loos Sei Moris ho Fiar",
+      "scripture_en": "Hebrews 10:38",
+      "scripture_tet": "Ebreu 10:38",
+      "en": "Even when the tempest strikes,\nI will not shrink back in fear;\n\nFor You have said the righteous\nshall live by faith alone.\n\nToday again, unshaken,\nI walk after You alone.",
+      "tet": "Maski anin-boot baku,\nhau sei la hakiduk ho tauk;\n\nTanba Ita hatete ona katak ema loos\nsei moris ho fiar mesak deit.\n\nOhin mos, la nakdoko,\nhau lao tuir Ita mesak deit."
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "title_en": "Give Thanks in All Circumstances",
+      "title_tet": "Fo Obrigadu iha Situasaun Hotu",
+      "scripture_en": "1 Thessalonians 5:18",
+      "scripture_tet": "1 Tesalonika 5:18",
+      "en": "On days I tread a rugged road,\nand when the sunlight warmly shines,\n\nEvery single moment of my life\nis grace bestowed by You.\n\nToday again with gratitude,\nI walk within Your will.",
+      "tet": "Iha loron hau sama dalan aat,\nno bainhira loro-matan nabilan manas,\n\nMomentu ida-idak hau nia moris nian\nmak grasa nebee Ita haraik.\n\nOhin mos ho laran-obrigadu,\nhau lao iha Ita nia hakarak laran."
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "title_en": "A World Fashioned by Your Word",
+      "title_tet": "Mundu Nebee Halo ho Ita nia Liafuan",
+      "scripture_en": "Hebrews 11:3",
+      "scripture_tet": "Ebreu 11:3",
+      "en": "By an unseen, sovereign hand,\nYou shaped all things by Your word;\n\nAnd the whole vast universe\nunfolded at Your will.\n\nToday I lean upon Your word\nand walk the path of faith.",
+      "tet": "Ho liman boot nebee la haree,\nIta halo buat hotu ho Ita nia liafuan;\n\nNo universu luan tomak\nloke aan tuir Ita nia hakarak.\n\nOhin hau sadere ba Ita nia liafuan\nhodi lao dalan fiar nian."
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "title_en": "A Worshiper of Faith",
+      "title_tet": "Adorador Fiar Nian",
+      "scripture_en": "Hebrews 11:4",
+      "scripture_tet": "Ebreu 11:4",
+      "en": "You looked upon the faithful gift\nthat Abel brought to You,\n\nAnd by Your boundless mercy\ndeclared his offering righteous.\n\nI too will walk the path of faith\nthat speaks beyond the grave.",
+      "tet": "Ita haree ba prezente laran-metin\nnebee Abel lori mai Ita,\n\nNo ho Ita nia laran-sadia rohan-laek\nhakotu nia sakrifisiu nudar loos.\n\nHau mos sei lao dalan fiar nian\nnebee koalia liu rate nia sorin."
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "title_en": "The Rewarder of Those Who Seek Him",
+      "title_tet": "Ida Nebee Fo Kolhen ba Sira Nebee Buka Nia",
+      "scripture_en": "Hebrews 11:6",
+      "scripture_tet": "Ebreu 11:6",
+      "en": "Seeking the living Lord,\nI draw near in trusting faith,\n\nBelieving that You reward\nall who earnestly seek Your face.\n\nMay every steady step I take\nbecome Your quiet joy.",
+      "tet": "Buka Nai nebee moris,\nhau hakbesik ho fiar metin,\n\nFiar katak Ita fo kolhen\nba ema hotu nebee buka Ita nia oin.\n\nHakat metin ida-idak nebee hau foti\nbele sai Ita nia ksolok hakmatek."
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "title_en": "Building the Ark of Faith",
+      "title_tet": "Harii Ró Fiar Nian",
+      "scripture_en": "Hebrews 11:7",
+      "scripture_tet": "Ebreu 11:7",
+      "en": "Before a warning from the Lord\nnot yet visible to the eye,\n\nFaith wrapped in holy reverence\nlabored to build an ark—\n\nObedience that overcame the world\nand became an heir of righteousness.\n\nThough wind and rain may beat,\nthough the watching world may scoff,\n\nI keep my Savior’s promised word\nengraved within my chest;\n\nToday again, in quiet trust,\nI build my ark of faith.",
+      "tet": "Iha avizu hosi Nai nia oin\nnebee matan seidauk haree,\n\nFiar nebee falun ho respeitu santu\nserbisu makaas harii ró boot—\n\nObediensia nebee manan mundu\nhodi sai erdeiru ba buat loos.\n\nMaski anin no udan baku,\nmaski mundu nebee haree hamnasa aat,\n\nHau rai hau nia Maksoin nia liafuan promesa\nhakerek metin iha hau nia fuan;\n\nOhin mos, ho fiar hakmatek,\nhau harii hau nia ró fiar nian."
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "title_en": "Following the Call",
+      "title_tet": "Tuir Bolu Nebee Haraik",
+      "scripture_en": "Hebrews 11:8",
+      "scripture_tet": "Ebreu 11:8",
+      "en": "Even when my hesitant feet\nknow not the road ahead,\n\nI follow by faith alone\nthe voice that called my name;\n\nAnd Your unseen promise shines,\na light to lead me on.",
+      "tet": "Maski hau nia ain nebee laran-rua\nla hatene dalan iha oin,\n\nHau tuir ho fiar mesak deit\nlian nebee bolu hau nia naran;\n\nNo Ita nia promesa nebee la haree nabilan,\nsai naroman atu lulu hau ba oin."
+    },
+    {
+      "id": 21,
+      "part": 2,
+      "title_en": "The Lord Who Answers with Thunder",
+      "title_tet": "Nai Nebee Hatan ho Rai-Tarutu",
+      "scripture_en": "1 Samuel 7:10",
+      "scripture_tet": "1 Samuel 7:10",
+      "en": "When fierce threats like Philistine hosts\nsweep over me with fear,\n\nI will not cease to lift my cry\nstraight upward to the Lord;\n\nGod, who thunders from the heights,\nby Your strength I shall live.",
+      "tet": "Bainhira ameasa makaas hanesan ema Filisteia\ntama mai hau ho tauk,\n\nHau sei la para atu hasae hau nia halerik\nba leten loos ba Nai;\n\nMaromak, nebee fo rai-tarutu hosi leten,\nho Ita nia kbiit hau sei moris."
+    },
+    {
+      "id": 22,
+      "part": 2,
+      "title_en": "A Pilgrim Bound for Home",
+      "title_tet": "Peregrinu Nebee Ba Uma",
+      "scripture_en": "Hebrews 11:13-16",
+      "scripture_tet": "Ebreu 11:13-16",
+      "en": "Even as a pilgrim on this earth\nwalking where the winds may blow,\n\nI hold that distant shining city\ndeep within my heart;\n\nToday again I set my face\ntoward the home You have prepared.\n\nJust as I tend with faithful care\nthe earthly days I am given,\n\nWhile waiting with an eager heart\nfor Your promised heavenly kingdom,\n\nYou are not ashamed to own us—\nand softly call our names.",
+      "tet": "Maski nudar peregrinu iha rai nee\nlao tuir fatin nebee anin huu,\n\nHau kaer metin sidade nabilan dook nee\nklean iha hau nia fuan laran;\n\nOhin mos hau foti hau nia oin\nba uma nebee Ita prepara ona.\n\nHanesan hau tau matan ho laran-metin\nba loron rai nian nebee fo mai hau,\n\nBainhira hein ho laran haksolok\nba Ita nia reinu lalehan nebee promete,\n\nIta la moe atu simu ami—\nno bolu ami nia naran ho mamar."
+    },
+    {
+      "id": 23,
+      "part": 2,
+      "title_en": "Faith That Overcomes the Trial",
+      "title_tet": "Fiar Nebee Manan Koko",
+      "scripture_en": "Hebrews 11:17-19",
+      "scripture_tet": "Ebreu 11:17-19",
+      "en": "When the hour of testing comes\nand I know not what to do,\n\nRemembering the faith that offered\nthe promised only son,\n\nI look in silence past the seen\nto trust Your will alone.\n\nThough weary circumstances bring\ntears that blur my sight,\n\nI hold with both hands firmly\nto the faith You gave to me;\n\nToday again, with courage,\nI walk the victor’s road.",
+      "tet": "Bainhira oras koko nian mai\nno hau la hatene atu halo saida,\n\nHanoin fali fiar nebee hasae\noan-mane mesak promesa nian,\n\nHau hateke nonook liu buat nebee haree\natu fiar deit Ita nia hakarak.\n\nMaski situasaun kole lori\nmatan-been nebee halo matan nakukun,\n\nHau kaer metin ho liman rua\nba fiar nebee Ita fo mai hau;\n\nOhin mos, ho laran-brani,\nhau lao dalan manan nian."
+    },
+    {
+      "id": 24,
+      "part": 2,
+      "title_en": "An Earnest Prayer for Our Children",
+      "title_tet": "Orasaun Makaas ba Ami nia Oan Sira",
+      "scripture_en": "Hebrews 11:20; Genesis 25:21",
+      "scripture_tet": "Ebreu 11:20; Jenezis 25:21",
+      "en": "Into Your hands I yield\nthe unseen days of tomorrow;\n\nLike Isaac’s earnest prayer of old,\nguide our children’s way,\n\nAnd make them shine as gentle light\nalong this darkened road.\n\nMay every longing of a parent’s heart\nalign with Your good will;\n\nAs we step forward in the hope\nof the dream You will fulfill,\n\nLead every footstep of our children\nin tender, steadfast grace.",
+      "tet": "Ba Ita nia liman hau entrega\nloron aban nebee la haree;\n\nHanesan Isak nia orasaun makaas uluk,\nlulu ami nia oan sira nia dalan,\n\nNo halo sira nabilan hanesan naroman mamar\niha dalan nakukun ida-nee.\n\nInan-aman nia laran hakarak hotu\nbele tuir Ita nia hakarak diak;\n\nBainhira ami hakat ba oin ho esperansa\nba mehi nebee Ita sei halo kompletu,\n\nLulu ami nia oan sira nia hakat hotu\niha grasa mamar no metin."
+    },
+    {
+      "id": 25,
+      "part": 2,
+      "title_en": "Seeing Him Who Is Invisible",
+      "title_tet": "Haree Ida Nebee La Haree",
+      "scripture_en": "Hebrews 11:26-27",
+      "scripture_tet": "Ebreu 11:26-27",
+      "en": "The glittering splendor of Egypt,\nthe fierce anger of the king—\n\nHe overcame them all\nas though seeing the unseen Lord.\n\nWe too will follow that same faith\nand walk in quiet obedience.",
+      "tet": "Riku-soin nabilan Ejiptu nian,\nno liurai nia hirus makaas—\n\nNia manan sira hotu\nhanesan haree Nai nebee la haree.\n\nAmi mos sei tuir fiar ida-nee\nhodi lao iha obediensia hakmatek."
+    },
+    {
+      "id": 26,
+      "part": 2,
+      "title_en": "Faith That Parts the Red Sea",
+      "title_tet": "Fiar Nebee Fahe Tasi Mean",
+      "scripture_en": "Hebrews 11:29",
+      "scripture_tet": "Ebreu 11:29",
+      "en": "Though the Red Sea blocks the path\nand Pharaoh’s army closes in,\n\nOne step taken at Your word\nopens dry ground through the deep.\n\nO along this rugged earthly road,\nI will walk by faith alone.",
+      "tet": "Maski Tasi Mean taka dalan\nno Farao nia soldadu sira besik mai,\n\nHakat ida foti tuir Ita nia liafuan\nloke rai maran iha tasi klean klaran.\n\nO iha dalan rai aat ida-nee,\nhau sei lao ho fiar mesak deit."
+    },
+    {
+      "id": 27,
+      "part": 2,
+      "title_en": "The Walls of Jericho",
+      "title_tet": "Muru Sidade Jeriko",
+      "scripture_en": "Hebrews 11:30; Joshua 6:20",
+      "scripture_tet": "Ebreu 11:30; Jozue 6:20",
+      "en": "Before a towering fortress wall,\nI feel so small and frail;\n\nBy human reason’s reckoning,\nI cannot take a single step—\n\nYet leaning on Your spoken word,\nI quietly walk on.\n\nAt the close of seven silent days,\nthe shout of faith rings out;\n\nPiercing despair and weariness,\nthe mighty walls come crashing down.\n\nToday again my eyes of faith\nare fixed on You alone.",
+      "tet": "Iha muru aas no metin nia oin,\nhau sente kiik no kbiit laek;\n\nTuir ema nia hanoin rasional,\nhau labele foti hakat ida—\n\nMaibe sadere ba Ita nia liafuan,\nhau lao ba oin ho hakmatek.\n\nIha loron hitu nonook nia rohan,\nhakilar fiar nian lian makaas;\n\nTama liu laran-tun no kole,\nmuru boot sira monu rahun.\n\nOhin mos hau nia matan fiar nian\nhateke metin deit ba Ita."
+    },
+    {
+      "id": 28,
+      "part": 2,
+      "title_en": "When Heaven’s Thunder Rolls",
+      "title_tet": "Bainhira Lalehan nia Rai-Tarutu Lian",
+      "scripture_en": "1 Samuel 7:10",
+      "scripture_tet": "1 Samuel 7:10",
+      "en": "Though the roar of enemy hosts\npresses right up to my door,\n\nI lay aside my plans and thoughts\nand bow down low before You;\n\nThen heaven’s mighty thunder rolls,\nand opens only Your way.",
+      "tet": "Maski funu-baluk sira nia hakilar\nbesik mai too hau nia odamatan,\n\nHau husik hau nia planu no hanoin\nhodi hakruuk kraik iha Ita nia oin;\n\nTuir mai lalehan nia rai-tarutu boot lian,\nhodi loke deit Ita nia dalan."
+    },
+    {
+      "id": 29,
+      "part": 2,
+      "title_en": "The Victory of Faith",
+      "title_tet": "Manan Fiar Nian",
+      "scripture_en": "Hebrews 11:33",
+      "scripture_tet": "Ebreu 11:33",
+      "en": "Lifting high the shield of faith\nto overcome a rugged world,\n\nShining the light of righteousness,\nwe claim Your promised word—\n\nTrusting alone the mighty power\nthat shut the lions’ mouths.\n\nThough fear rolls in like crashing waves\nto bar the road ahead,\n\nI boldly clasp Your living word\nand walk the path of truth;\n\nGrant victory to every life\nthat calls upon Your name.",
+      "tet": "Foti aas eskudu fiar nian\natu manan mundu aat ida-nee,\n\nNabilan naroman justisa nian,\nami kaer Ita nia liafuan promesa—\n\nFiar mesak deit kbiit boot\nnebee taka leaun sira nia ibun.\n\nMaski tauk mai hanesan laloran makaas\natu taka dalan iha oin,\n\nHau kaer brani Ita nia liafuan moris\nhodi lao dalan lia-loos nian;\n\nHaraik manan ba moris ida-idak\nnebee bolu Ita nia naran."
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "title_en": "Glory Beyond the Cross",
+      "title_tet": "Gloria iha Kruz nia Sorin",
+      "scripture_en": "Hebrews 12:2",
+      "scripture_tet": "Ebreu 12:2",
+      "en": "For the joy set out before You,\nYou endured the bitter cross,\n\nAnd sat down at the right hand\nof God’s majestic throne.\n\nEach passing day I fix my gaze on You\nand live within Your faith.",
+      "tet": "Tanba ksolok nebee tau iha Ita nia oin,\nIta tahan kruz nebee moruk,\n\nNo tuur iha liman-loos\nMaromak nia kadeira gloria nian.\n\nLoron ida-idak hau hateke metin ba Ita\nhodi moris iha Ita nia fiar laran."
+    },
+    {
+      "id": 31,
+      "part": 3,
+      "title_en": "The Path of Peace and Holiness",
+      "title_tet": "Dalan Dame no Santidade Nian",
+      "scripture_en": "Hebrews 12:14",
+      "scripture_tet": "Ebreu 12:14",
+      "en": "With every soul I meet along the way,\nI will strive to live in peace;\n\nPursuing holiness of life,\nI will walk as a child of light—\n\nFor without these,\nno one can see the Lord.",
+      "tet": "Ho ema hotu nebee hau hasoru iha dalan,\nhau sei hakaas aan atu moris iha dame;\n\nBuka moris nebee santu,\nhau sei lao hanesan oan naroman nian—\n\nTanba la iha buat sira nee,\nla iha ema ida bele haree Nai."
+    },
+    {
+      "id": 32,
+      "part": 3,
+      "title_en": "Contentment in Your Company",
+      "title_tet": "Kontente iha Ita nia Maluk",
+      "scripture_en": "Hebrews 13:5",
+      "scripture_tet": "Ebreu 13:5",
+      "en": "Content with all I hold today,\nI remember Your unfailing grace;\n\nLest I walk the rugged road alone,\nYou stay beside me always.\n\nWith steadfast patience in my heart,\nI will build a blessed life.",
+      "tet": "Kontente ho buat hotu nebee hau iha ohin,\nhau hanoin Ita nia grasa nebee la lakon;\n\nAtu hau keta lao mesak iha dalan aat,\nIta hela iha hau nia sorin nafatin.\n\nHo pasiensia metin iha hau nia laran,\nhau sei harii moris nebee hetan bensa."
+    },
+    {
+      "id": 33,
+      "part": 3,
+      "title_en": "The Light of My Helper",
+      "title_tet": "Naroman Hau nia Ajudante Nian",
+      "scripture_en": "Hebrews 13:6",
+      "scripture_tet": "Ebreu 13:6",
+      "en": "Though fear along this rugged road\nclouds and blocks my sight,\n\nI trust that You, my Helper,\nstand close beside me here;\n\nShine forth the light of wisdom\nand guide me in the right way.",
+      "tet": "Maski tauk iha dalan aat ida-nee\ntaka no halo nakukun hau nia matan,\n\nHau fiar katak Ita, hau nia Ajudante,\nhamriik besik iha hau nia sorin;\n\nNabilan sai naroman matenek nian\nhodi lulu hau iha dalan nebee loos."
+    },
+    {
+      "id": 34,
+      "part": 3,
+      "title_en": "Hold Fast My Shaken Heart",
+      "title_tet": "Kaer Metin Hau nia Laran Nakdoko",
+      "scripture_en": "Hebrews 13:8-9; James 1:6",
+      "scripture_tet": "Ebreu 13:8-9; Tiago 1:6",
+      "en": "When shifting winds begin to blow,\nI tremble like a fragile reed;\n\nI am ashamed of this weak heart\nso tossed by circumstance.\n\nOnly by walking close with You\nwill I know a blessed life.",
+      "tet": "Bainhira anin muda-aan komesa huu,\nhau nakdoko hanesan duut mihis;\n\nHau moe tanba laran fraku ida-nee\nnebee situasaun soe ba mai.\n\nDeit ho lao besik ho Ita\nhau sei hatene moris nebee hetan bensa."
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "title_en": "Holy Morning of Christmas",
+      "title_tet": "Dadeer Santu Natal Nian",
+      "scripture_en": "Luke 2:10-14",
+      "scripture_tet": "Lukas 2:10-14",
+      "en": "At the light that parted the night sky,\nall fear retreated far away;\n\nA great and radiant joy descended\nto illuminate the earth.\n\nWe engrave Your blessed tidings\ndeep within our hearts.\n\nYou planted true and living hope\ninside a darkened world;\n\nNow the grace poured out upon my life\nflows outward to my neighbor.\n\nOn this sacred Christmas morning,\nI praise You, Lord, alone.",
+      "tet": "Iha naroman nebee fahe lalehan kalan,\ntauk hotu halai dook tiha;\n\nKsolok boot no nabilan tuun mai\natu halo naroman rai tomak.\n\nAmi hakerek Ita nia liafuan diak\nklean iha ami nia fuan laran.\n\nIta kuda esperansa loos no moris\niha mundu nakukun ida nia laran;\n\nAgora grasa nebee fakar iha hau nia moris\nsuli sai ba hau nia maluk sira.\n\nIha dadeer santu Natal nian nee,\nhau hahi Ita, Nai, mesak deit."
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "title_en": "A Savior Born in David’s Town",
+      "title_tet": "Maksoin Moris iha David nia Sidade",
+      "scripture_en": "Luke 2:11; Matthew 1:21",
+      "scripture_tet": "Lukas 2:11; Mateus 1:21",
+      "en": "In David’s lowly, chilly town,\na Savior has been born;\n\nHe came down to this waiting earth\nto rescue sinful souls.\n\nHolding this great grace of joy,\nI will walk the blessed road.",
+      "tet": "Iha David nia sidade kraik no malirin,\nMaksoin ida moris mai ona;\n\nNia tuun mai iha rai nebee hein nee\natu salva klamar sala-nain sira.\n\nKaer metin grasa boot ksolok nian nee,\nhau sei lao dalan bensa nian."
+    }
+  ]
+}
