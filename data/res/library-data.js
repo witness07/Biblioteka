@@ -605,6 +605,17 @@ const BOOKS_DATABASE = [
         description: "Revista fulan-fulan!",
         coverImage: "images/dromos-vol12.png",
         heyzineUrl: "https://heyzine.com/flip-book/9afc3291c8.html"
+    },
+    {
+        id: 1044,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Devosaun Diáriu Janeiru 2027 — João 18–21 & Apóstolu 1–10 (Q.T. TL)",
+        author: "QuietTime Timor-Leste",
+        issueLabel: "Foun • Q.T. Janeiru",
+        description: "Meditasaun loron-loron husi loron 1 to'o 31 fulan-Janeiru 2027 (João 18–21 & Apóstolu 1–10) iha lian Tetun no Inglés, kompletu ho insight teolójiku, pergunta reflesaun no orasaun.",
+        coverImage: "images/QT-image/cover-2027-01.webp", // ※ 새 표지 이미지 파일명에 맞게 수정하세요
+        customUrl: "QT-html/q-time-2027-01.html"
     }
 ];
 
