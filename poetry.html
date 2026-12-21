@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteka — Poetry Viewer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --paper: #fdfbf7;
+      --ink: #2c2a27;
+      --ink-muted: #6c665c;
+      --gold: #a68b5b;
+      --gold-light: #dfd3bd;
+      --gold-dark: #856d42;
+      --shadow: 0 12px 36px rgba(44, 42, 39, 0.08);
+      --font-body-size: 1.15rem;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(253, 251, 247, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--gold-light);
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: transparent;
+      border: 1px solid var(--gold-light);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-icon:hover {
+      border-color: var(--gold);
+      background: rgba(166, 139, 91, 0.08);
+    }
+
+    .book-title-bar {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .book-subtitle-bar {
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      background: #efeae0;
+      border-radius: 999px;
+      padding: 3px;
+      border: 1px solid var(--gold-light);
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .seg-btn.active {
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .font-btn {
+      border: 1px solid var(--gold-light);
+      background: var(--paper);
+      color: var(--ink);
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .font-btn:hover {
+      border-color: var(--gold);
+    }
+
+    /* Main Stage */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 32px;
+    }
+
+    /* Fixed-size Poem Card */
+    .poem-card {
+      position: relative;
+      width: 100%;
+      max-width: 980px;
+      height: clamp(560px, 72vh, 660px);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      border-radius: 6px;
+      padding: 46px 52px 38px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .frame-svg {
+      position: absolute;
+      inset: 14px;
+      width: calc(100% - 28px);
+      height: calc(100% - 28px);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .card-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      height: 100%;
+      min-height: 0;
+    }
+
+    .part-banner {
+      flex-shrink: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.92rem;
+      font-style: italic;
+      color: var(--gold-dark);
+      border-bottom: 1px solid var(--gold-light);
+      padding-bottom: 8px;
+    }
+
+    /* Scrollable Poem Body Area */
+    .poem-grid {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: start;
+      padding: 10px 8px 10px 0;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gold-light) transparent;
+    }
+
+    .poem-grid::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .poem-grid::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .poem-grid::-webkit-scrollbar-thumb {
+      background: var(--gold-light);
+      border-radius: 999px;
+    }
+
+    .poem-grid::-webkit-scrollbar-thumb:hover {
+      background: var(--gold);
+    }
+
+    .poem-grid.single-col {
+      grid-template-columns: 1fr;
+      max-width: 620px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .poem-col {
+      display: flex;
+      flex-direction: column;
+      margin: auto 0;
+    }
+
+    .poem-col.en-col {
+      border-right: 1px solid var(--gold-light);
+      padding-right: 36px;
+    }
+
+    .poem-grid.single-col .poem-col.en-col {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .lang-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .poem-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.85rem;
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .poem-body {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: var(--font-body-size);
+      line-height: 1.65;
+      color: #34312d;
+      white-space: pre-line;
+    }
+
+    .card-footer {
+      flex-shrink: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-top: 1px solid var(--gold-light);
+      padding-top: 10px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .scripture-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--gold-dark);
+    }
+
+    .page-counter {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.95rem;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Bottom Navigation */
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .nav-btn {
+      background: var(--paper);
+      border: 1px solid var(--gold-light);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 10px 22px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      border-color: var(--gold);
+      background: var(--gold);
+      color: #fff;
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* Slide-out TOC Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(44, 42, 39, 0.35);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(360px, 88vw);
+      background: var(--paper);
+      z-index: 100;
+      box-shadow: 8px 0 30px rgba(0, 0, 0, 0.12);
+      transform: translateX(-100%);
+      transition: transform 0.28s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 18px 28px;
+    }
+
+    .toc-part-heading {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--gold-dark);
+      margin: 16px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--gold-light);
+    }
+
+    .toc-part-heading:first-child {
+      margin-top: 0;
+    }
+
+    .toc-item-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 10px;
+      cursor: pointer;
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      transition: background 0.15s ease;
+    }
+
+    .toc-item-btn:hover {
+      background: rgba(166, 139, 91, 0.1);
+    }
+
+    .toc-item-btn.active {
+      background: rgba(166, 139, 91, 0.18);
+    }
+
+    .toc-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      color: var(--gold-dark);
+      min-width: 24px;
+    }
+
+    .toc-titles {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .toc-en {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .toc-tet {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    .status-msg {
+      text-align: center;
+      color: var(--ink-muted);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      padding: 60px 20px;
+      margin: auto;
+    }
+
+    /* Responsive Mobile */
+    @media (max-width: 768px) {
+      .poem-card {
+        height: clamp(520px, 72vh, 660px);
+        padding: 34px 22px 28px;
+      }
+      .frame-svg {
+        inset: 8px;
+        width: calc(100% - 16px);
+        height: calc(100% - 16px);
+      }
+      .poem-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+        padding: 6px 4px 6px 0;
+      }
+      .poem-col {
+        margin: 0;
+      }
+      .poem-col.en-col {
+        border-right: none;
+        border-bottom: 1px solid var(--gold-light);
+        padding-right: 0;
+        padding-bottom: 22px;
+      }
+      .poem-title {
+        font-size: 1.55rem;
+        margin-bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="index.html" class="btn-icon" title="Back to Library">← Library</a>
+      <button class="btn-icon" id="tocToggleBtn" type="button">☰ Contents</button>
+      <div>
+        <div class="book-title-bar" id="bookTitleBar">Loading Poetry...</div>
+        <div class="book-subtitle-bar" id="bookSubtitleBar"></div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="seg-group" role="group" aria-label="Language mode">
+        <button class="seg-btn active" data-lang="both" type="button">Both</button>
+        <button class="seg-btn" data-lang="en" type="button">EN</button>
+        <button class="seg-btn" data-lang="tet" type="button">TET</button>
+      </div>
+      <button class="font-btn" id="fontDownBtn" type="button" title="Smaller text">A-</button>
+      <button class="font-btn" id="fontUpBtn" type="button" title="Larger text">A+</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="poem-card" id="poemCard">
+      <svg class="frame-svg" viewBox="0 0 1000 680" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M 36 8 H 964 Q 992 8 992 36 V 644 Q 992 672 964 672 H 36 Q 8 672 8 644 V 36 Q 8 8 36 8 Z"
+              stroke="#a68b5b" stroke-width="1.2" />
+        <path d="M 48 20 H 952 A 28 28 0 0 0 980 48 V 632 A 28 28 0 0 0 952 660 H 48 A 28 28 0 0 0 20 632 V 48 A 28 28 0 0 0 48 20 Z"
+              stroke="#dfd3bd" stroke-width="0.9" />
+      </svg>
+
+      <div class="card-inner" id="cardInner">
+        <div class="status-msg">Loading poems...</div>
+      </div>
+    </article>
+
+    <div class="nav-controls">
+      <button class="nav-btn" id="prevBtn" type="button">← Previous</button>
+      <span id="navCounter" class="page-counter">01 / 36</span>
+      <button class="nav-btn" id="nextBtn" type="button">Next →</button>
+    </div>
+  </main>
+
+  <!-- TOC Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="tocDrawer" aria-label="Table of Contents">
+    <div class="drawer-header">
+      <h2>Contents / Indise</h2>
+      <button class="btn-icon" id="tocCloseBtn" type="button">✕</button>
+    </div>
+    <div class="drawer-body" id="tocBody"></div>
+  </aside>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const dataUrl = params.get('data') || 'data/res/poetry/elder_park_poems_01.json';
+
+    let bookData = null;
+    let currentIndex = 0;
+    let langMode = 'both';
+    let fontSizeRem = 1.18;
+
+    const cardInner = document.getElementById('cardInner');
+    const bookTitleBar = document.getElementById('bookTitleBar');
+    const bookSubtitleBar = document.getElementById('bookSubtitleBar');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const navCounter = document.getElementById('navCounter');
+    const tocDrawer = document.getElementById('tocDrawer');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    const tocBody = document.getElementById('tocBody');
+
+    async function loadPoetry() {
+      try {
+        const res = await fetch(dataUrl);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        bookData = await res.json();
+
+        document.title = `${bookData.meta.title_en} — Biblioteka`;
+        bookTitleBar.textContent = bookData.meta.title_en;
+        bookSubtitleBar.textContent = `${bookData.meta.title_tet} · ${bookData.meta.author}`;
+
+        const startPoem = parseInt(params.get('poem'), 10);
+        if (!isNaN(startPoem) && startPoem >= 1 && startPoem <= bookData.poems.length) {
+          currentIndex = startPoem - 1;
+        }
+
+        renderTOC();
+        renderPoem();
+      } catch (err) {
+        cardInner.innerHTML = `<div class="status-msg">Could not load poetry file.<br/><small>${dataUrl}</small></div>`;
+        console.error(err);
+      }
+    }
+
+    function renderPoem() {
+      if (!bookData) return;
+      const poem = bookData.poems[currentIndex];
+      const partMeta = bookData.meta.parts[String(poem.part)] || { title_en: '', title_tet: '' };
+      const total = bookData.poems.length;
+      const numStr = String(poem.id).padStart(2, '0');
+      const totalStr = String(total).padStart(2, '0');
+
+      const showEn = langMode === 'both' || langMode === 'en';
+      const showTet = langMode === 'both' || langMode === 'tet';
+      const gridClass = langMode === 'both' ? 'poem-grid' : 'poem-grid single-col';
+
+      let colsHtml = '';
+      if (showEn) {
+        colsHtml += `
+          <section class="poem-col en-col">
+            <div class="lang-label">Poem ${numStr} · English</div>
+            <h1 class="poem-title">${poem.title_en}</h1>
+            <div class="poem-body">${poem.en}</div>
+          </section>
+        `;
+      }
+      if (showTet) {
+        colsHtml += `
+          <section class="poem-col tet-col">
+            <div class="lang-label">${showEn ? 'Tetun' : 'Poem ' + numStr + ' · Tetun'}</div>
+            <h1 class="poem-title">${poem.title_tet}</h1>
+            <div class="poem-body">${poem.tet}</div>
+          </section>
+        `;
+      }
+
+      const scriptureText =
+        langMode === 'en' ? poem.scripture_en :
+        langMode === 'tet' ? poem.scripture_tet :
+        `${poem.scripture_en} &nbsp;|&nbsp; ${poem.scripture_tet}`;
+
+      cardInner.innerHTML = `
+        <div class="part-banner">
+          <span>${showEn ? partMeta.title_en : partMeta.title_tet}</span>
+          ${langMode === 'both' ? `<span>${partMeta.title_tet}</span>` : ''}
+        </div>
+        <div class="${gridClass}">${colsHtml}</div>
+        <div class="card-footer">
+          <div class="scripture-badge">✦ ${scriptureText}</div>
+          <div class="page-counter">${numStr} / ${totalStr}</div>
+        </div>
+      `;
+
+      // Reset inner scroll to top whenever a new poem loads
+      const gridEl = cardInner.querySelector('.poem-grid');
+      if (gridEl) gridEl.scrollTop = 0;
+
+      navCounter.textContent = `${numStr} / ${totalStr}`;
+      prevBtn.disabled = currentIndex === 0;
+      nextBtn.disabled = currentIndex === total - 1;
+
+      document.querySelectorAll('.toc-item-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.idx) === currentIndex);
+      });
+    }
+
+    function renderTOC() {
+      if (!bookData) return;
+      const parts = bookData.meta.parts;
+      let html = '';
+      Object.keys(parts).forEach(partKey => {
+        const pInfo = parts[partKey];
+        const items = bookData.poems
+          .map((poem, idx) => ({ poem, idx }))
+          .filter(x => String(x.poem.part) === partKey);
+
+        html += `<div class="toc-part-heading">${pInfo.title_en}</div>`;
+        items.forEach(({ poem, idx }) => {
+          html += `
+            <button class="toc-item-btn" data-idx="${idx}" type="button">
+              <span class="toc-num">${String(poem.id).padStart(2, '0')}</span>
+              <span class="toc-titles">
+                <span class="toc-en">${poem.title_en}</span>
+                <span class="toc-tet">${poem.title_tet}</span>
+              </span>
+            </button>
+          `;
+        });
+      });
+      tocBody.innerHTML = html;
+      tocBody.querySelectorAll('.toc-item-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentIndex = Number(btn.dataset.idx);
+          renderPoem();
+          closeDrawer();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    }
+
+    function openDrawer() {
+      tocDrawer.classList.add('open');
+      drawerBackdrop.classList.add('open');
+    }
+
+    function closeDrawer() {
+      tocDrawer.classList.remove('open');
+      drawerBackdrop.classList.remove('open');
+    }
+
+    // Event listeners
+    prevBtn.addEventListener('click', () => {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderPoem();
+      }
+    });
+
+    nextBtn.addEventListener('click', () => {
+      if (bookData && currentIndex < bookData.poems.length - 1) {
+        currentIndex++;
+        renderPoem();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') prevBtn.click();
+      if (e.key === 'ArrowRight') nextBtn.click();
+      if (e.key === 'Escape') closeDrawer();
+    });
+
+    document.getElementById('tocToggleBtn').addEventListener('click', openDrawer);
+    document.getElementById('tocCloseBtn').addEventListener('click', closeDrawer);
+    drawerBackdrop.addEventListener('click', closeDrawer);
+
+    document.querySelectorAll('.seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        langMode = btn.dataset.lang;
+        renderPoem();
+      });
+    });
+
+    document.getElementById('fontUpBtn').addEventListener('click', () => {
+      fontSizeRem = Math.min(1.6, +(fontSizeRem + 0.08).toFixed(2));
+      document.documentElement.style.setProperty('--font-body-size', fontSizeRem + 'rem');
+    });
+
+    document.getElementById('fontDownBtn').addEventListener('click', () => {
+      fontSizeRem = Math.max(0.95, +(fontSizeRem - 0.08).toFixed(2));
+      document.documentElement.style.setProperty('--font-body-size', fontSizeRem + 'rem');
+    });
+
+    loadPoetry();
+  </script>
+</body>
+</html>
