@@ -98,18 +98,18 @@ const BOOKS_DATABASE = [
         customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-1.json"
     },
    
-    
     {
-        id: 1024,
-        publisherId: "pub-3",
+        id: 1045,
+        publisherId: "pub-2",
         isNew: true,
-        title: "Lenuk Tasi iha Ilha Atauro ho Rui (Baby Sea Turtle and Rui on Atauro Island)",
-        author: "S&J Press • Biblioteka ba Labarik",
-        issueLabel: "Foun • Istória 01",
-        description: "Istória edukativa kona-ba Rui ne'ebé salva lenuk tasi oan husi rede iha tasi-ibun Ilha Atauro iha lian Tetun no Inglés, ho pergunta reflesaun ba inan-aman.",
-        coverImage: "images/stories/story_01/page1.webp",
-        customUrl: "story.html?book=story_01&pub=pub-3"
+        title: "Dalan Peregrinu nian nebee Nakonu ho Grasa (A Pilgrim's Path Filled with Grace)",
+        author: "Elder Heeseop Park",
+        issueLabel: "Foun • Poezia",
+        description: "Kolesaun poezia sarani 36 iha lian Tetun no Inglés, kompletu ho referénsia Eskritura no devosaun loron-loron.",
+        coverImage: "images/poetry/elder_park_cover.webp", // ※ 실제 저장한 표지 이미지 경로에 맞게 수정하세요
+        customUrl: "poetry.html?data=data/res/poetry/elder_park_poems_01.json"
     },
+    
     // library-data.js 내 BOOKS_DATABASE 배열의 [신간 도서 (isNew: true)] 구간에 추가
   
   
@@ -174,6 +174,17 @@ const BOOKS_DATABASE = [
         description: "Guia disipuladu no esperansa ba sarani foun sira kona-ba tuir Jesus bainhira familia la komprende, evanjelhu loos, dixernimentu, fidelidade Kristu nian, espera ho fiar, aten brani no tahan too rohan.",
         coverImage: "images/bookLet/bl-hope-04.webp",
         customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-4.json"
+    },
+    {
+        id: 1024,
+        publisherId: "pub-3",
+        isNew: false,
+        title: "Lenuk Tasi iha Ilha Atauro ho Rui (Baby Sea Turtle and Rui on Atauro Island)",
+        author: "S&J Press • Biblioteka ba Labarik",
+        issueLabel: "Foun • Istória 01",
+        description: "Istória edukativa kona-ba Rui ne'ebé salva lenuk tasi oan husi rede iha tasi-ibun Ilha Atauro iha lian Tetun no Inglés, ho pergunta reflesaun ba inan-aman.",
+        coverImage: "images/stories/story_01/page1.webp",
+        customUrl: "story.html?book=story_01&pub=pub-3"
     },
     {
     id: 1023,
