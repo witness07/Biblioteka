@@ -109,17 +109,7 @@ const BOOKS_DATABASE = [
         customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-1.json"
     },
    
-    {
-        id: 1045,
-        publisherId: "pub-2",
-        isNew: true,
-        title: "Dalan Peregrinu nian nebee Nakonu ho Grasa (A Pilgrim's Path Filled with Grace)",
-        author: "Elder Heeseop Park",
-        issueLabel: "Foun • Poezia",
-        description: "Kolesaun poezia sarani 36 iha lian Tetun no Inglés, kompletu ho referénsia Eskritura no devosaun loron-loron.",
-        coverImage: "images/poetry/elder_park_cover.webp", // ※ 실제 저장한 표지 이미지 경로에 맞게 수정하세요
-        customUrl: "poetry.html?data=data/res/poetry/elder_park_poems_01.json"
-    },
+   
     
     // library-data.js 내 BOOKS_DATABASE 배열의 [신간 도서 (isNew: true)] 구간에 추가
   
@@ -130,7 +120,18 @@ const BOOKS_DATABASE = [
     // ======================================================================
     // [지난 출판물 (isNew: false)]
     // ======================================================================
-      {
+     {
+        id: 1045,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Dalan Peregrinu nian nebee Nakonu ho Grasa (A Pilgrim's Path Filled with Grace)",
+        author: "Elder Heeseop Park",
+        issueLabel: "Foun • Poezia",
+        description: "Kolesaun poezia sarani 36 iha lian Tetun no Inglés, kompletu ho referénsia Eskritura no devosaun loron-loron.",
+        coverImage: "images/poetry/elder_park_cover.webp", // ※ 실제 저장한 표지 이미지 경로에 맞게 수정하세요
+        customUrl: "poetry.html?data=data/res/poetry/elder_park_poems_01.json"
+    },  
+    {
         id: 1029,
         publisherId: "pub-2",
         isNew: false,
