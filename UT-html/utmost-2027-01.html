@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="tet">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hau nia Diak Liu ba Nia Nebee Aas Liu — Janeiru 2027 | Biblioteka</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #faf8f4;
+      --card-bg: #ffffff;
+      --primary: #1e3a5f;
+      --primary-light: #2d5488;
+      --primary-soft: #eef3f9;
+      --accent: #b8860b;
+      --text-main: #22292f;
+      --text-muted: #5f6c7b;
+      --border-soft: #e6e0d4;
+      --devotional-font-size: 1.05rem;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .serif-title {
+      font-family: 'Lora', Georgia, serif;
+    }
+
+    .reading-body {
+      font-size: var(--devotional-font-size);
+      line-height: 1.8;
+    }
+
+    .lang-btn-active {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Compact Calendar Bar & Popover (q-time-2027-01.html style) */
+    .ut-cal-bar {
+      position: relative;
+      border-top: 1px solid #f0ebe0;
+      background: rgba(250, 248, 244, 0.94);
+    }
+
+    .ut-cal-bar-inner {
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: 0.45rem 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .ut-step-btn {
+      flex-shrink: 0;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-soft);
+      background: #ffffff;
+      color: var(--primary);
+      font-size: 1.05rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease;
+    }
+
+    .ut-step-btn:hover:not(:disabled) {
+      background: #ebe5d8;
+    }
+
+    .ut-step-btn:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    .ut-date-trigger {
+      flex: 1;
+      max-width: 20rem;
+      margin: 0 auto;
+      padding: 0.38rem 0.9rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-soft);
+      background: #ffffff;
+      color: var(--primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .ut-date-trigger:hover {
+      border-color: var(--accent);
+      box-shadow: 0 1px 4px rgba(30, 58, 95, 0.08);
+    }
+
+    .ut-cal-popover {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      margin-top: 0.3rem;
+      width: min(calc(100vw - 2rem), 20rem);
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: 1rem;
+      box-shadow: 0 20px 25px -5px rgba(30, 58, 95, 0.14), 0 8px 10px -6px rgba(30, 58, 95, 0.08);
+      padding: 0.875rem;
+      z-index: 40;
+    }
+
+    .ut-cal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.6rem;
+    }
+
+    .ut-cal-month-btn {
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 9999px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: default;
+      opacity: 0.25;
+    }
+
+    .ut-cal-month-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .ut-cal-weekdays,
+    .ut-cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 0.25rem;
+      text-align: center;
+    }
+
+    .ut-cal-weekdays {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #8b95a5;
+      margin-bottom: 0.25rem;
+    }
+
+    .ut-cal-day-btn {
+      height: 2rem;
+      width: 100%;
+      border-radius: 0.5rem;
+      border: none;
+      font-size: 0.78rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .ut-cal-day-btn--available {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .ut-cal-day-btn--available:hover {
+      background: #dce6f3;
+    }
+
+    .ut-cal-day-btn--selected {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(30, 58, 95, 0.25);
+    }
+
+    .ut-cal-hint {
+      margin-top: 0.6rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid #f0ebe0;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Smooth fade when switching days */
+    .fade-in {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Header + Compact Calendar Bar -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-[#e6e0d4] shadow-sm">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <a href="../index.html" class="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-[#1e3a5f] hover:text-[#b8860b] transition-colors shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span>Biblioteka</span>
+        </a>
+        <span class="text-[#d6cfc0]">|</span>
+        <div class="truncate">
+          <h1 class="text-sm sm:text-base font-bold text-[#1e3a5f] truncate">My Utmost for His Highest</h1>
+          <p class="text-[11px] text-[#5f6c7b] truncate">Hau nia Diak Liu ba Nia Nebee Aas Liu</p>
+        </div>
+      </div>
+
+      <!-- Font Size Controls -->
+      <div class="flex items-center gap-1 shrink-0">
+        <button id="font-dec" type="button" title="Hamenu letra (Smaller text)" class="px-2 py-1 text-xs font-semibold rounded border border-[#e6e0d4] bg-[#faf8f4] hover:bg-[#ebe5d8] text-[#1e3a5f]">A-</button>
+        <button id="font-inc" type="button" title="Haboot letra (Larger text)" class="px-2 py-1 text-xs font-semibold rounded border border-[#e6e0d4] bg-[#faf8f4] hover:bg-[#ebe5d8] text-[#1e3a5f]">A+</button>
+      </div>
+    </div>
+
+    <!-- Slim Calendar Navigation Bar (Default collapsed) -->
+    <div id="calendarBarWrapper" class="ut-cal-bar">
+      <div class="ut-cal-bar-inner">
+        <button id="prev-day-top" type="button" aria-label="Previous day" class="ut-step-btn">‹</button>
+
+        <button id="btnOpenCalendar" type="button" aria-expanded="false" class="ut-date-trigger">
+          <span id="currentDayLabel">Loron 1</span>
+          <span id="currentDateLabel" style="color:#8b95a5;font-weight:400;">· 2027-01-01</span>
+          <span style="color:#b8860b;font-size:0.75rem;">▾</span>
+        </button>
+
+        <button id="next-day-top" type="button" aria-label="Next day" class="ut-step-btn">›</button>
+      </div>
+
+      <!-- Compact Popover Calendar (Hidden by default) -->
+      <div id="calendarPopover" class="ut-cal-popover hidden">
+        <div class="ut-cal-head">
+          <button type="button" class="ut-cal-month-btn" aria-label="Previous month" disabled>‹</button>
+          <div id="calendarMonthTitle" class="ut-cal-month-title">Jan 2027</div>
+          <button type="button" class="ut-cal-month-btn" aria-label="Next month" disabled>›</button>
+        </div>
+
+        <div id="calendarWeekdays" class="ut-cal-weekdays"></div>
+        <div id="calendarGrid" class="ut-cal-grid"></div>
+        <div id="calendarHint" class="ut-cal-hint"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-5 sm:py-7">
+
+    <!-- Language Mode Controls -->
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div class="inline-flex rounded-full border border-[#e6e0d4] bg-white p-1 shadow-sm" role="group" aria-label="Language mode">
+        <button type="button" data-lang="tet" class="lang-btn px-3 py-1 text-xs sm:text-sm font-semibold rounded-full transition-colors">Tetun</button>
+        <button type="button" data-lang="en" class="lang-btn px-3 py-1 text-xs sm:text-sm font-semibold rounded-full transition-colors">English</button>
+        <button type="button" data-lang="dual" class="lang-btn px-3 py-1 text-xs sm:text-sm font-semibold rounded-full transition-colors">Tetun + EN</button>
+      </div>
+      <span id="day-indicator" class="text-xs font-semibold text-[#5f6c7b] px-2.5 py-1 rounded-full bg-white border border-[#e6e0d4]">1 / 31</span>
+    </div>
+
+    <!-- Loading / Error State -->
+    <div id="status-box" class="bg-white rounded-2xl border border-[#e6e0d4] p-8 text-center text-[#5f6c7b]">
+      <p class="text-sm font-medium">Karegadu dadus devosaun nian... (Loading devotionals...)</p>
+    </div>
+
+    <!-- Devotional Card -->
+    <article id="devotional-card" class="hidden bg-white rounded-2xl border border-[#e6e0d4] shadow-sm overflow-hidden fade-in">
+      <!-- Card Header -->
+      <div class="bg-[#1e3a5f] text-white px-5 sm:px-8 py-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span id="entry-date-label" class="text-xs uppercase tracking-wider font-semibold text-[#f3d27a]"></span>
+          <span class="text-xs text-white/75">Oswald Chambers</span>
+        </div>
+        <h2 id="entry-title-tet" class="serif-title text-xl sm:text-2xl font-bold leading-snug"></h2>
+        <p id="entry-title-en" class="serif-title text-base sm:text-lg italic text-white/85 mt-1"></p>
+      </div>
+
+      <!-- Bible Verse Banner -->
+      <div class="bg-[#faf6ec] border-b border-[#e6e0d4] px-5 sm:px-8 py-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#b8860b]">Versikulu Biblia / Scripture</span>
+          <a id="bible-link" href="../bible.html" class="inline-flex items-center gap-1 text-xs sm:text-sm font-semibold text-[#1e3a5f] hover:text-[#b8860b] underline decoration-[#b8860b]/50 underline-offset-2 transition-colors">
+            <span id="entry-bible-ref"></span>
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+        </div>
+        <blockquote id="entry-bible-tet" class="serif-title text-base sm:text-[1.08rem] italic text-[#2c353d] leading-relaxed"></blockquote>
+      </div>
+
+      <!-- Reading Body -->
+      <div class="px-5 sm:px-8 py-6 sm:py-8 space-y-6">
+        <!-- Tetun Section -->
+        <section id="section-tet">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#1e3a5f]"></span>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[#1e3a5f]">Tetun</h3>
+          </div>
+          <p id="entry-tet-text" class="reading-body text-[#22292f] whitespace-pre-line"></p>
+        </section>
+
+        <!-- Divider for Dual Mode -->
+        <hr id="dual-divider" class="border-[#e6e0d4] hidden" />
+
+        <!-- English Section -->
+        <section id="section-en" class="hidden">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#b8860b]"></span>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[#b8860b]">English</h3>
+          </div>
+          <p id="entry-en-text" class="reading-body text-[#374151] whitespace-pre-line"></p>
+        </section>
+
+        <!-- Prayer Box -->
+        <section class="mt-8 rounded-xl bg-[#f4f7fa] border border-[#dce4ee] p-5 sm:p-6">
+          <div class="flex items-center gap-2 mb-3">
+            <svg class="w-4 h-4 text-[#1e3a5f]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[#1e3a5f]">Orasaun / Prayer</h3>
+          </div>
+          <p id="entry-prayer-tet" class="reading-body text-[#1e3a5f] font-medium"></p>
+          <p id="entry-prayer-en" class="reading-body text-[#4b5563] italic mt-3 pt-3 border-t border-[#dce4ee] hidden"></p>
+        </section>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <div class="bg-[#faf8f4] border-t border-[#e6e0d4] px-5 sm:px-8 py-4 flex items-center justify-between gap-3">
+        <button id="prev-day-bottom" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium rounded-lg border border-[#e6e0d4] bg-white text-[#1e3a5f] hover:bg-[#ebe5d8] disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+          &larr; Loron Anterior
+        </button>
+        <button id="next-day-bottom" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium rounded-lg bg-[#1e3a5f] text-white hover:bg-[#2d5488] disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
+          Loron Tuir Mai &rarr;
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[#e6e0d4] bg-white/80 py-5 px-4 text-center text-xs text-[#5f6c7b]">
+    <p>Biblioteka Digital &mdash; <em>My Utmost for His Highest</em> (Public Domain 1927 Edition, Adapted for Timor-Leste)</p>
+  </footer>
+
+  <script>
+    (function () {
+      const DATA_URL = '../data/res/utmost/utmost-january.json';
+      const STORAGE_DAY_KEY = 'utmost_2027_01_day';
+      const STORAGE_LANG_KEY = 'utmost_2027_01_lang';
+      const STORAGE_FONT_KEY = 'utmost_font_size';
+
+      const TARGET_YEAR = 2027;
+      const TARGET_MONTH = 1; // January
+      const FIRST_DAY_WEEKDAY = 5; // Jan 1, 2027 = Friday (0=Sun)
+      const TOTAL_DAYS_IN_JAN = 31;
+
+      const CAL_LABELS = {
+        tet: {
+          dayPrefix: 'Loron',
+          monthShort: 'Jan',
+          weekdays: ['Dom', 'Seg', 'Ter', 'Kua', 'Kin', 'Ses', 'Sáb'],
+          hint: 'Hili loron Janeiru ne’ebé marka ho kór'
+        },
+        en: {
+          dayPrefix: 'Day',
+          monthShort: 'Jan',
+          weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+          hint: 'Tap a highlighted January date'
+        }
+      };
+
+      let entries = [];
+      let currentDay = 1;
+      let currentLang = localStorage.getItem(STORAGE_LANG_KEY) || 'tet';
+      let fontSize = parseFloat(localStorage.getItem(STORAGE_FONT_KEY)) || 1.05;
+
+      // DOM elements
+      const statusBox = document.getElementById('status-box');
+      const card = document.getElementById('devotional-card');
+      const calendarBarWrapper = document.getElementById('calendarBarWrapper');
+      const calendarPopover = document.getElementById('calendarPopover');
+      const btnOpenCalendar = document.getElementById('btnOpenCalendar');
+      const calendarMonthTitle = document.getElementById('calendarMonthTitle');
+      const calendarWeekdays = document.getElementById('calendarWeekdays');
+      const calendarGrid = document.getElementById('calendarGrid');
+      const calendarHint = document.getElementById('calendarHint');
+      const currentDayLabel = document.getElementById('currentDayLabel');
+      const currentDateLabel = document.getElementById('currentDateLabel');
+
+      const entryDateLabel = document.getElementById('entry-date-label');
+      const entryTitleTet = document.getElementById('entry-title-tet');
+      const entryTitleEn = document.getElementById('entry-title-en');
+      const entryBibleRef = document.getElementById('entry-bible-ref');
+      const bibleLink = document.getElementById('bible-link');
+      const entryBibleTet = document.getElementById('entry-bible-tet');
+      const entryTetText = document.getElementById('entry-tet-text');
+      const entryEnText = document.getElementById('entry-en-text');
+      const entryPrayerTet = document.getElementById('entry-prayer-tet');
+      const entryPrayerEn = document.getElementById('entry-prayer-en');
+
+      const sectionTet = document.getElementById('section-tet');
+      const sectionEn = document.getElementById('section-en');
+      const dualDivider = document.getElementById('dual-divider');
+
+      const dayIndicator = document.getElementById('day-indicator');
+      const prevTop = document.getElementById('prev-day-top');
+      const nextTop = document.getElementById('next-day-top');
+      const prevBottom = document.getElementById('prev-day-bottom');
+      const nextBottom = document.getElementById('next-day-bottom');
+
+      function formatIso(day) {
+        return `${TARGET_YEAR}-${String(TARGET_MONTH).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+      }
+
+      // Apply font size
+      function applyFontSize() {
+        document.documentElement.style.setProperty('--devotional-font-size', `${fontSize.toFixed(2)}rem`);
+        localStorage.setItem(STORAGE_FONT_KEY, fontSize.toFixed(2));
+      }
+
+      document.getElementById('font-inc').addEventListener('click', () => {
+        if (fontSize < 1.45) {
+          fontSize += 0.08;
+          applyFontSize();
+        }
+      });
+
+      document.getElementById('font-dec').addEventListener('click', () => {
+        if (fontSize > 0.85) {
+          fontSize -= 0.08;
+          applyFontSize();
+        }
+      });
+
+      // Popover open/close
+      function setCalendarOpen(isOpen) {
+        calendarPopover.classList.toggle('hidden', !isOpen);
+        btnOpenCalendar.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        if (isOpen) renderCalendar();
+      }
+
+      btnOpenCalendar.addEventListener('click', () => {
+        const willOpen = calendarPopover.classList.contains('hidden');
+        setCalendarOpen(willOpen);
+      });
+
+      document.addEventListener('click', (event) => {
+        if (calendarBarWrapper && !calendarBarWrapper.contains(event.target)) {
+          setCalendarOpen(false);
+        }
+      });
+
+      // Render Compact January 2027 Calendar Popover
+      function renderCalendar() {
+        const ui = currentLang === 'en' ? CAL_LABELS.en : CAL_LABELS.tet;
+        calendarMonthTitle.textContent = `${ui.monthShort} ${TARGET_YEAR}`;
+        calendarWeekdays.innerHTML = ui.weekdays.map(w => `<div>${w}</div>`).join('');
+        calendarHint.textContent = ui.hint;
+        calendarGrid.innerHTML = '';
+
+        for (let i = 0; i < FIRST_DAY_WEEKDAY; i++) {
+          const blank = document.createElement('div');
+          blank.style.height = '2rem';
+          calendarGrid.appendChild(blank);
+        }
+
+        for (let d = 1; d <= TOTAL_DAYS_IN_JAN; d++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = String(d);
+          btn.className = d === currentDay
+            ? 'ut-cal-day-btn ut-cal-day-btn--selected'
+            : 'ut-cal-day-btn ut-cal-day-btn--available';
+
+          btn.addEventListener('click', () => {
+            selectDay(d, true);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+          calendarGrid.appendChild(btn);
+        }
+      }
+
+      // Apply Language Display Mode
+      function applyLangMode() {
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          btn.classList.toggle('lang-btn-active', btn.dataset.lang === currentLang);
+          btn.classList.toggle('text-[#5f6c7b]', btn.dataset.lang !== currentLang);
+        });
+
+        if (currentLang === 'tet') {
+          sectionTet.classList.remove('hidden');
+          sectionEn.classList.add('hidden');
+          dualDivider.classList.add('hidden');
+          entryTitleTet.classList.remove('hidden');
+          entryTitleEn.classList.add('hidden');
+          entryPrayerTet.classList.remove('hidden');
+          entryPrayerEn.classList.add('hidden');
+        } else if (currentLang === 'en') {
+          sectionTet.classList.add('hidden');
+          sectionEn.classList.remove('hidden');
+          dualDivider.classList.add('hidden');
+          entryTitleTet.classList.add('hidden');
+          entryTitleEn.classList.remove('hidden');
+          entryPrayerTet.classList.add('hidden');
+          entryPrayerEn.classList.remove('hidden');
+          entryPrayerEn.classList.remove('mt-3', 'pt-3', 'border-t', 'border-[#dce4ee]');
+        } else {
+          sectionTet.classList.remove('hidden');
+          sectionEn.classList.remove('hidden');
+          dualDivider.classList.remove('hidden');
+          entryTitleTet.classList.remove('hidden');
+          entryTitleEn.classList.remove('hidden');
+          entryPrayerTet.classList.remove('hidden');
+          entryPrayerEn.classList.remove('hidden');
+          entryPrayerEn.classList.add('mt-3', 'pt-3', 'border-t', 'border-[#dce4ee]');
+        }
+
+        const ui = currentLang === 'en' ? CAL_LABELS.en : CAL_LABELS.tet;
+        currentDayLabel.textContent = `${ui.dayPrefix} ${currentDay}`;
+        renderCalendar();
+
+        localStorage.setItem(STORAGE_LANG_KEY, currentLang);
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentLang = btn.dataset.lang;
+          applyLangMode();
+        });
+      });
+
+      // Render Selected Day
+      function selectDay(day, closePopover = true) {
+        const entry = entries.find(item => Number(item.day) === Number(day));
+        if (!entry) return;
+
+        currentDay = Number(entry.day);
+        localStorage.setItem(STORAGE_DAY_KEY, String(currentDay));
+
+        if (history.replaceState) {
+          history.replaceState(null, '', `#day-${currentDay}`);
+        }
+
+        const ui = currentLang === 'en' ? CAL_LABELS.en : CAL_LABELS.tet;
+        currentDayLabel.textContent = `${ui.dayPrefix} ${currentDay}`;
+        currentDateLabel.textContent = `· ${formatIso(currentDay)}`;
+
+        entryDateLabel.textContent = `${entry.date_label}, ${TARGET_YEAR}`;
+        entryTitleTet.textContent = entry.title_tet || '';
+        entryTitleEn.textContent = entry.title_en || '';
+        entryBibleRef.textContent = entry.bible_ref || '';
+        bibleLink.href = `../bible.html?ref=${encodeURIComponent(entry.bible_ref || '')}`;
+        entryBibleTet.textContent = entry.bible_tet ? `“${entry.bible_tet}”` : '';
+
+        entryTetText.textContent = entry.tet_text || '';
+        entryEnText.textContent = entry.en_text || '';
+        entryPrayerTet.textContent = entry.prayer_tet || '';
+        entryPrayerEn.textContent = entry.prayer_en || '';
+
+        dayIndicator.textContent = `${currentDay} / ${TOTAL_DAYS_IN_JAN}`;
+
+        const atStart = currentDay <= 1;
+        const atEnd = currentDay >= TOTAL_DAYS_IN_JAN;
+        prevTop.disabled = atStart;
+        prevBottom.disabled = atStart;
+        nextTop.disabled = atEnd;
+        nextBottom.disabled = atEnd;
+
+        if (closePopover) {
+          setCalendarOpen(false);
+        } else {
+          renderCalendar();
+        }
+
+        card.classList.remove('fade-in');
+        void card.offsetWidth;
+        card.classList.add('fade-in');
+      }
+
+      // Navigation Handlers
+      function goPrev() {
+        if (currentDay > 1) {
+          selectDay(currentDay - 1, false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      function goNext() {
+        if (currentDay < TOTAL_DAYS_IN_JAN) {
+          selectDay(currentDay + 1, false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      prevTop.addEventListener('click', goPrev);
+      prevBottom.addEventListener('click', goPrev);
+      nextTop.addEventListener('click', goNext);
+      nextBottom.addEventListener('click', goNext);
+
+      // Determine Initial Day
+      function getInitialDay() {
+        const hashMatch = window.location.hash.match(/^#day-(\d+)$/);
+        if (hashMatch) {
+          const parsed = parseInt(hashMatch[1], 10);
+          if (parsed >= 1 && parsed <= TOTAL_DAYS_IN_JAN) return parsed;
+        }
+        const saved = parseInt(localStorage.getItem(STORAGE_DAY_KEY), 10);
+        if (saved >= 1 && saved <= TOTAL_DAYS_IN_JAN) return saved;
+        return 1;
+      }
+
+      // Initialize
+      applyFontSize();
+      applyLangMode();
+
+      fetch(DATA_URL)
+        .then(res => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then(data => {
+          entries = Array.isArray(data) ? data : [];
+          if (entries.length === 0) {
+            throw new Error('Dadus la iha (Empty JSON)');
+          }
+          statusBox.classList.add('hidden');
+          card.classList.remove('hidden');
+          selectDay(getInitialDay(), true);
+        })
+        .catch(err => {
+          console.error('Failed to load utmost-january.json:', err);
+          statusBox.innerHTML = `
+            <p class="text-sm font-semibold text-red-700 mb-1">La konsege karega dadus (Failed to load data)</p>
+            <p class="text-xs text-[#5f6c7b]">Favor verifika ficheiru: <code>${DATA_URL}</code></p>
+            <p class="text-[11px] text-[#8a94a6] mt-2">${err.message}</p>
+          `;
+        });
+    })();
+  </script>
+</body>
+</html>
