@@ -209,8 +209,13 @@
       cursor: pointer;
     }
 
-    .qt-cal-month-btn:hover {
+    .qt-cal-month-btn:hover:not(:disabled) {
       background: #f1f5f9;
+    }
+
+    .qt-cal-month-btn:disabled {
+      opacity: 0.25;
+      cursor: default;
     }
 
     .qt-cal-month-title {
@@ -651,6 +656,7 @@
             onclick="shiftCalendarMonth(-1)"
             class="qt-cal-month-btn"
             aria-label="Previous month"
+            disabled
           >
             ‹
           </button>
@@ -661,6 +667,7 @@
             onclick="shiftCalendarMonth(1)"
             class="qt-cal-month-btn"
             aria-label="Next month"
+            disabled
           >
             ›
           </button>
@@ -780,12 +787,12 @@
     </article>
   </main>
 
- <script>
+  <script>
     // 월별 전용 파일 설정 (새 호를 만들 때는 아래 3개 값만 수정하세요)
     const DATA_URL = '../data/res/QT/q-month-2027-01.json';
     const TETUN_BIBLE_URL = '../data/res/tetun_bible.json';
-    const TARGET_MONTH = 12;
-    const TARGET_YEAR = 2026;
+    const TARGET_MONTH = 1;
+    const TARGET_YEAR = 2027;
 
     const BIBLE_BOOKS = [
       { num: 1, code: "GEN", name: "Jénesis", nlt: "Genesis" },
@@ -878,7 +885,7 @@
         backToFull: 'Haree Devosaun Kompletu',
         loadingBible: 'Karrega hela testu Bíblia Tetun...',
         missingBible: 'La hetan testu Bíblia Tetun ba versíkulu sira-ne’e.',
-        weekdays: ['Dom', 'Seg', 'Ter', 'Kua', 'Kin', 'Sáb', 'Dom'],
+        weekdays: ['Dom', 'Seg', 'Ter', 'Kua', 'Kin', 'Ses', 'Sáb'],
         monthNames: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'],
         monthFullNames: ['Janeiru', 'Fevereiru', 'Marsu', 'Abríl', 'Maiu', 'Juñu', 'Jullu', 'Agostu', 'Setembru', 'Outubru', 'Novembru', 'Dezembru'],
         calHint: 'Hili loron ne’ebé marka ho kór',
@@ -1256,15 +1263,8 @@
     }
 
     function shiftCalendarMonth(delta) {
-      calMonth += delta;
-      if (calMonth < 0) {
-        calMonth = 11;
-        calYear -= 1;
-      } else if (calMonth > 11) {
-        calMonth = 0;
-        calYear += 1;
-      }
-      renderCalendar();
+      // 2027년 1월 고정 (다른 달 이동 방지)
+      return;
     }
 
     function renderCalendar() {
@@ -1496,7 +1496,5 @@
 
     init();
   </script>
-</body>
-</html>
 </body>
 </html>
