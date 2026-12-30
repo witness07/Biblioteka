@@ -87,6 +87,17 @@ const BOOKS_DATABASE = [
         customUrl: "QT-html/q-time-2027-01.html"
     },
     {
+        id: 1046,
+        publisherId: "pub-2",
+        isNew: true,
+        title: "Hau nia Diak Liu ba Nia Nebee Aas Liu — Janeiru 2027 (My Utmost for His Highest)",
+        author: "Oswald Chambers",
+        issueLabel: "Foun • Devosaun Janeiru",
+        description: "Devosaun loron-loron husi loron 1 to'o 31 fulan-Janeiru 2027 iha lian Tetun no Inglés, kompletu ho versikulu Biblia no orasaun.",
+        coverImage: "images/UT-image/ut-cover-01.webp",
+        customUrl: "UT-html/utmost-2027-01.html"
+    },
+    {
         id: 1040,
         publisherId: "pub-2",
         isNew: true,
@@ -96,17 +107,6 @@ const BOOKS_DATABASE = [
         description: "Liafuan kmaan no esperansa hosi Maromak nia Liafuan ba sarani foun sira nebee hasoru laran-susar, tauk, mesak, laran-kraik no kalan nakukun.",
         coverImage: "images/bookLet/bl-hope-02.webp",
         customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-2.json"
-    },
-    {
-        id: 1039,
-        publisherId: "pub-2",
-        isNew: true,
-        title: "Esperansa iha Tempu Difisil (Hope in Difficult Times)",
-        author: "S&J Press",
-        issueLabel: "Foun • Esperansa 1",
-        description: "Guia disipuladu no ksolok ba sarani foun sira kona-ba oinsá hetan esperansa, pasiensia, haraik aan, komunhaun no promesa lalehan foun iha tempu susar laran.",
-        coverImage: "images/bookLet/bl-hope-01.webp",
-        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-1.json"
     },
    
    
@@ -121,6 +121,18 @@ const BOOKS_DATABASE = [
     // [지난 출판물 (isNew: false)]
     // ======================================================================
      {
+        id: 1039,
+        publisherId: "pub-2",
+        isNew: false,
+        title: "Esperansa iha Tempu Difisil (Hope in Difficult Times)",
+        author: "S&J Press",
+        issueLabel: "Foun • Esperansa 1",
+        description: "Guia disipuladu no ksolok ba sarani foun sira kona-ba oinsá hetan esperansa, pasiensia, haraik aan, komunhaun no promesa lalehan foun iha tempu susar laran.",
+        coverImage: "images/bookLet/bl-hope-01.webp",
+        customUrl: "booklet-viewer.html?file=data/res/bookLetJs/booklet-h-1.json"
+    },
+   
+    {
         id: 1045,
         publisherId: "pub-2",
         isNew: false,
