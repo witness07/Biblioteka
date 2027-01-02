@@ -625,15 +625,22 @@
       nextTop.addEventListener('click', goNext);
       nextBottom.addEventListener('click', goNext);
 
-      // Determine Initial Day
+     // Determine Initial Day (1. URL 해시 -> 2. 시스템 날짜(1월일 때) -> 3. 기본값 1일)
       function getInitialDay() {
         const hashMatch = window.location.hash.match(/^#day-(\d+)$/);
         if (hashMatch) {
           const parsed = parseInt(hashMatch[1], 10);
           if (parsed >= 1 && parsed <= TOTAL_DAYS_IN_JAN) return parsed;
         }
-        const saved = parseInt(localStorage.getItem(STORAGE_DAY_KEY), 10);
-        if (saved >= 1 && saved <= TOTAL_DAYS_IN_JAN) return saved;
+
+        const now = new Date();
+        const todayMonth = now.getMonth() + 1; // 1월 = 1
+        const todayDay = now.getDate();
+
+        if (todayMonth === TARGET_MONTH && todayDay >= 1 && todayDay <= TOTAL_DAYS_IN_JAN) {
+          return todayDay;
+        }
+
         return 1;
       }
 
